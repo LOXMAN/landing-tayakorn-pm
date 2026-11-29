@@ -32,7 +32,7 @@ ALLOWED = {
     'assets/s08-ai-4roles-codex.png',
     'assets/s08-fde-onsite-codex.png',
     'assets/s10-my-goals-codex.png',
-    'assets/tayakorn-srisoem-pm-khaojai-it-resume.pdf',
+    'assets/tayakorn-srisoem-pm-resume.pdf',
     'scripts/check_site.py',
 }
 
