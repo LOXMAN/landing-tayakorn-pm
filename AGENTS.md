@@ -10,7 +10,7 @@ repo นี้เก็บหน้า landing HTML ไฟล์เดียว 
 | --- | --- |
 | `index.html` | หน้า landing หลัก (CSS, JS และ favicon แบบ data URI อยู่ในไฟล์) |
 | `assets/*.png`, `assets/*.jpg` | ภาพประกอบแบบแบน 9 ไฟล์ (PNG 6, JPEG 3) |
-| `assets/tayakorn-srisoem-pm-khaojai-it-resume.pdf` | ไฟล์ resume ฉบับ PDF สำหรับดาวน์โหลด |
+| `assets/tayakorn-srisoem-pm-resume.pdf` | ไฟล์ resume ฉบับ PDF สำหรับดาวน์โหลด |
 | `assets/fonts/` | ฟอนต์ Google Sans, IBM Plex Sans Thai และใบอนุญาต `OFL-*.txt` |
 | `scripts/check_site.py` | ตัวตรวจโครงสร้างไฟล์ ลิงก์ และ metadata ของภาพ |
 | `.nojekyll` | สั่ง GitHub Pages ข้าม Jekyll เพื่อเสิร์ฟ static HTML ตรง ๆ |
