@@ -1,0 +1,3225 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <meta name="description" content="ทยากร ศรีเสริม (ท็อป) — Project Manager ด้านซอฟต์แวร์และ AI Transformation" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Cpath d='M9 10h14v3.5h-5.2V23h-3.6v-9.5H9V10z' fill='%23f97316'/%3E%3C/svg%3E" />
+  <title>ทยากร ศรีเสริม (ท็อป) | Project Manager</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
+  <style>
+    @font-face {
+      font-family: "IBM Plex Sans Thai";
+      src: url("assets/fonts/IBMPlexSansThai-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans Thai";
+      src: url("assets/fonts/IBMPlexSansThai-Medium.ttf") format("truetype");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans Thai";
+      src: url("assets/fonts/IBMPlexSansThai-SemiBold.ttf") format("truetype");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans Thai";
+      src: url("assets/fonts/IBMPlexSansThai-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans";
+      src: url("assets/fonts/GoogleSans-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans";
+      src: url("assets/fonts/GoogleSans-Medium.ttf") format("truetype");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Google Sans";
+      src: url("assets/fonts/GoogleSans-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      /* Typography */
+      --font-display: "IBM Plex Sans Thai", "Sukhumvit Set", sans-serif;
+      --font-body: "Google Sans", "IBM Plex Sans Thai", "Sukhumvit Set", sans-serif;
+
+      /* Semantic Accent: Top Only */
+      --color-top-accent: #f97316;
+      --color-top-accent-hover: #ea580c;
+      --color-top-accent-text: #c2410c;
+      --color-top-accent-soft: #fff7ed;
+      --color-top-accent-border: #fdba74;
+
+      /* Neutral & Structure */
+      --color-navy: #0f172a;
+      --color-navy-elevated: #162033;
+      --color-navy-soft: #1e293b;
+      --color-slate-700: #334155;
+      --color-slate-600: #475569;
+      --color-slate-500: #64748b;
+      --color-slate-300: #cbd5e1;
+      --color-slate-200: #e2e8f0;
+
+      /* Surfaces */
+      --bg-canvas-light: #ffffff;
+      --bg-canvas-subtle: #f8fafc;
+      --bg-surface-tint: #f1f5f9;
+
+      /* Text & Dividers on Dark */
+      --text-on-navy: #ffffff;
+      --text-on-navy-muted: #cbd5e1;
+      --text-on-accent: #0f172a;
+      --border-on-navy: rgba(255, 255, 255, 0.22);
+      --border-hairline-dark: rgba(255, 255, 255, 0.14);
+
+      /* Layout & Motion */
+      --radius-card: 4px;
+      --container-max: 1180px;
+      --nav-height: 60px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--color-navy);
+      background: var(--bg-canvas-light);
+      overflow-x: clip;
+      word-break: normal;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    .hero-title,
+    .hero-role,
+    .section-title,
+    .box-heading,
+    .story-title,
+    .evidence-title,
+    .timeline-panel-title,
+    .timeline-panel-heading,
+    .footer-title,
+    .timeline-org {
+      text-wrap: balance;
+    }
+
+    p,
+    li,
+    .hero-subtitle,
+    .section-subtitle,
+    .timeline-hint,
+    .timeline-role,
+    .timeline-panel-role,
+    .timeline-list li,
+    .box-text,
+    .box-list li,
+    .story-text,
+    .footer-closing-note,
+    .footer-bar {
+      text-wrap: pretty;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .bi {
+      display: inline-block;
+      vertical-align: -0.125em;
+      flex-shrink: 0;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    .sr-only-control {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      z-index: 100;
+      background: var(--color-navy);
+      color: var(--text-on-navy);
+      padding: 12px 18px;
+      border-radius: var(--radius-card);
+      font-weight: 600;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+      outline: 3px solid var(--color-navy);
+      outline-offset: 2px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--color-navy);
+      outline-offset: 2px;
+    }
+
+    section[id],
+    footer[id] {
+      scroll-margin-top: 76px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* 1. Sticky Header & Nav (Neutral Navy/Slate ONLY — 0% Orange) */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--bg-canvas-light);
+      border-bottom: 1px solid var(--color-slate-200);
+    }
+
+    .top-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      padding-top: 6px;
+      padding-bottom: 6px;
+    }
+
+    .brand-mark {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--color-navy);
+      white-space: nowrap;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .nav-scroll {
+      overflow-x: auto;
+      overflow-y: visible;
+      flex: 1 1 auto;
+      min-width: 0;
+      max-width: 100%;
+      padding: 4px 0;
+      scrollbar-width: none;
+    }
+
+    .nav-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 4px;
+      width: max-content;
+      min-width: 100%;
+    }
+
+    .nav-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 8px 10px;
+      border-radius: var(--radius-card);
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      line-height: 1.25;
+      font-weight: 500;
+      color: var(--color-slate-700);
+      white-space: nowrap;
+      border-bottom: 2px solid transparent;
+      transition: transform 0.16s ease, opacity 0.16s ease;
+    }
+
+    .nav-links a:focus-visible {
+      background: var(--bg-surface-tint);
+      color: var(--color-navy);
+      outline-offset: -2px;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .nav-links a:hover {
+        background: var(--bg-surface-tint);
+        color: var(--color-navy);
+      }
+    }
+
+    .nav-links a[aria-current="location"] {
+      color: var(--color-navy);
+      font-weight: 700;
+      border-bottom-color: var(--color-navy);
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+
+    .nav-links a.nav-resume-link {
+      border: 1px solid var(--color-top-accent);
+      background: var(--color-top-accent);
+      color: var(--text-on-navy);
+      font-weight: 600;
+      margin-left: 4px;
+    }
+
+    .nav-links a.nav-resume-link:focus-visible {
+      background: var(--color-top-accent-hover);
+      border-color: var(--color-top-accent-hover);
+      color: var(--text-on-navy);
+    }
+
+    .nav-links a.nav-deck-link {
+      border: 1px solid var(--color-slate-300);
+      background: var(--bg-canvas-subtle);
+      color: var(--color-navy);
+      font-weight: 600;
+      margin-left: 4px;
+    }
+
+    .nav-links a.nav-deck-link:focus-visible {
+      border-color: var(--color-navy);
+      background: var(--bg-surface-tint);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .nav-links a.nav-resume-link:hover {
+        background: var(--color-top-accent-hover);
+        border-color: var(--color-top-accent-hover);
+        color: var(--text-on-navy);
+      }
+
+      .nav-links a.nav-deck-link:hover {
+        border-color: var(--color-navy);
+        background: var(--bg-surface-tint);
+      }
+    }
+
+    .mobile-nav-actions {
+      display: none;
+    }
+
+    /* 2. Hero Navy (d5 Linear Tonal Elevation + 3-Stat Frame + Same-Tab Deck CTA) */
+    .hero-section {
+      background: linear-gradient(180deg, var(--color-navy) 0%, var(--color-navy-elevated) 100%);
+      color: var(--text-on-navy);
+      padding: 52px 0 44px;
+      border-bottom: 1px solid var(--border-hairline-dark);
+    }
+
+    .hero-section :focus-visible {
+      outline-color: var(--text-on-navy);
+    }
+
+    .hero-main {
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: 1fr 370px;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-on-navy);
+    }
+
+    .hero-role {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--text-on-navy);
+      padding-bottom: 8px;
+      border-bottom: 4px solid var(--color-top-accent);
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-body);
+      font-size: 19px;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--text-on-navy-muted);
+      max-width: 58ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      padding-top: 4px;
+    }
+
+    .btn-resume {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 24px;
+      border-radius: var(--radius-card);
+      background: var(--color-top-accent);
+      color: var(--text-on-accent);
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      border: 1px solid var(--color-top-accent);
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.16s ease;
+    }
+
+    .btn-resume:focus-visible {
+      background: var(--color-top-accent-hover);
+      border-color: var(--color-top-accent-hover);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn-resume:hover {
+        background: var(--color-top-accent-hover);
+        border-color: var(--color-top-accent-hover);
+      }
+    }
+
+    .btn-resume:active {
+      transform: translateY(1px);
+    }
+
+    .btn-secondary-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 22px;
+      border-radius: var(--radius-card);
+      background: var(--color-navy-soft);
+      color: var(--text-on-navy);
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.3;
+      border: 1px solid var(--border-on-navy);
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.16s ease;
+    }
+
+    .btn-secondary-dark:focus-visible {
+      background: var(--color-slate-700);
+      border-color: var(--text-on-navy);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn-secondary-dark:hover {
+        background: var(--color-slate-700);
+        border-color: var(--text-on-navy);
+      }
+    }
+
+    .btn-secondary-dark:active {
+      transform: translateY(1px);
+    }
+
+    .cover-visual-frame {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      height: auto;
+      min-height: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--border-hairline-dark);
+      outline: 2px solid var(--color-top-accent);
+      outline-offset: 4px;
+      background: var(--color-navy-soft);
+      overflow: hidden;
+    }
+
+    .cover-visual-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    /* 3-Stat Frame */
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      width: 100%;
+      padding: 20px 24px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-hairline-dark);
+      border-radius: var(--radius-card);
+    }
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-right: 20px;
+      min-width: 0;
+    }
+
+    .stat-item + .stat-item {
+      border-left: 1px solid var(--border-on-navy);
+      padding-left: 20px;
+    }
+
+    .stat-value {
+      font-family: var(--font-display);
+      font-size: 46px;
+      font-weight: 600;
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      color: var(--text-on-navy);
+    }
+
+    .stat-label {
+      font-family: var(--font-body);
+      font-size: 15.5px;
+      font-weight: 400;
+      line-height: 1.4;
+      white-space: nowrap;
+      color: var(--text-on-navy-muted);
+    }
+
+    /* Animation: Hero secondary elements + Scroll Reveal (0 CDN, GPU-composited, Hero h1 visible at t=0) */
+    @keyframes heroRevealOnce {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-anim-2 {
+        animation: heroRevealOnce 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.06s both;
+      }
+      .hero-anim-3 {
+        animation: heroRevealOnce 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.14s both;
+      }
+
+      .js .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+        transition-delay: calc(var(--stagger, 0) * 80ms);
+      }
+
+      .js .reveal.is-visible {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* Shared Section Rhythm & Head */
+    .section {
+      padding: 52px 0;
+      background: var(--bg-canvas-light);
+      border-bottom: 1px solid var(--color-slate-200);
+    }
+
+    .section--subtle {
+      background: var(--bg-canvas-subtle);
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--color-navy);
+    }
+
+    .section-subtitle {
+      font-family: var(--font-body);
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 1.45;
+      color: var(--color-slate-600);
+      max-width: 72ch;
+    }
+
+    /* Shared Boxes & Borderless c5 Kicker */
+    .badge {
+      display: inline-block;
+      padding: 0;
+      border: none;
+      background: transparent;
+      border-radius: 0;
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      line-height: 1.35;
+      color: var(--color-slate-600);
+    }
+
+    .badge--top {
+      color: var(--color-top-accent-text);
+    }
+
+    .grid-2-equal {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .box {
+      background: var(--bg-canvas-light);
+      border: 1px solid var(--color-slate-300);
+      border-radius: var(--radius-card);
+      padding: 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .box--subtle {
+      background: var(--bg-canvas-light);
+    }
+
+    .box--top {
+      background: linear-gradient(180deg, var(--color-navy) 0%, var(--color-navy-elevated) 100%);
+      border-color: var(--border-hairline-dark);
+      color: var(--text-on-navy);
+    }
+
+    .box--top .badge--top {
+      color: var(--color-top-accent);
+    }
+
+    .box--top-warm {
+      background: var(--color-top-accent-soft);
+      border: 2px solid var(--color-top-accent);
+      color: var(--color-navy);
+    }
+
+    .box--top-warm .badge--top {
+      color: var(--color-top-accent-text);
+    }
+
+    .box-heading {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--color-navy);
+    }
+
+    .box--top .box-heading {
+      color: var(--text-on-navy);
+    }
+
+    .text-accent {
+      color: var(--color-top-accent);
+    }
+
+    .box-text {
+      font-family: var(--font-body);
+      font-size: 16.5px;
+      font-weight: 400;
+      line-height: 1.6;
+      color: var(--color-slate-700);
+      max-width: 72ch;
+    }
+
+    .box--top .box-text {
+      color: var(--text-on-navy-muted);
+    }
+
+    .box-list {
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-size: 16.5px;
+      font-weight: 400;
+      line-height: 1.55;
+      color: var(--color-slate-700);
+    }
+
+    .box--top .box-list {
+      color: var(--text-on-navy);
+    }
+
+    /* 3. Snapshot Section (S02: 3-Role Summary Bar + 2x2 Grid) */
+    .snapshot-summary {
+      background: var(--bg-canvas-light);
+      border: 1px solid var(--color-slate-300);
+      border-radius: var(--radius-card);
+      padding: 18px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .snapshot-total {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 22px;
+      border-radius: var(--radius-card);
+      background: var(--color-navy);
+      color: var(--text-on-navy);
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+
+    .snapshot-roles {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .snapshot-role {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.45;
+      color: var(--color-slate-700);
+    }
+
+    .snapshot-role-name {
+      flex: 0 0 96px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--color-navy);
+      white-space: nowrap;
+    }
+
+    .snapshot-role-desc {
+      white-space: nowrap;
+    }
+
+    .snapshot-quote {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 600;
+      line-height: 1.5;
+      color: var(--color-navy);
+    }
+
+    .snapshot-frame {
+      font-family: var(--font-body);
+      font-size: 15.5px;
+      line-height: 1.5;
+      color: var(--color-slate-700);
+      padding-top: 10px;
+      border-top: 1px solid var(--color-top-accent-border);
+    }
+
+    .kv-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--color-slate-700);
+    }
+
+    .kv-label {
+      font-weight: 700;
+      color: var(--color-navy);
+    }
+
+    /* 4. Timeline 5 Real Periods */
+    .timeline-hint {
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--color-slate-600);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .timeline-stage {
+      position: relative;
+      min-height: 590px;
+    }
+
+    .timeline {
+      list-style: none;
+      position: static;
+      width: 54%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 16px;
+      top: 28px;
+      bottom: 28px;
+      width: 2px;
+      background: var(--color-slate-300);
+    }
+
+    .timeline-rail-progress {
+      position: absolute;
+      left: 16px;
+      top: 28px;
+      bottom: 28px;
+      width: 2px;
+      background: var(--color-navy);
+      transform-origin: top center;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    @keyframes timelineLineDraw {
+      from {
+        transform: scaleY(0.15);
+      }
+      to {
+        transform: scaleY(1);
+      }
+    }
+
+    @supports (animation-timeline: view()) {
+      @media (prefers-reduced-motion: no-preference) {
+        .timeline-rail-progress {
+          animation: timelineLineDraw linear both;
+          animation-timeline: view();
+          animation-range: entry 15% cover 65%;
+        }
+      }
+    }
+
+    @supports not (animation-timeline: view()) {
+      @media (prefers-reduced-motion: no-preference) {
+        .timeline-rail-progress {
+          transform: scaleY(0.2);
+          transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .timeline.is-drawn .timeline-rail-progress {
+          transform: scaleY(1);
+        }
+      }
+    }
+
+    .timeline-item {
+      position: static;
+      display: flex;
+      align-items: center;
+    }
+
+    .timeline-row-wrap {
+      position: static;
+      display: flex;
+      align-items: center;
+      width: 100%;
+    }
+
+    .timeline-marker {
+      position: relative;
+      z-index: 2;
+      flex-shrink: 0;
+      margin-left: 10px;
+      margin-right: 14px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--bg-canvas-light);
+      border: 3px solid var(--color-slate-500);
+      pointer-events: none;
+      transition: transform 0.16s ease, opacity 0.16s ease;
+    }
+
+    .timeline-item:has(.timeline-disclosure[open]) .timeline-marker {
+      background: var(--color-top-accent);
+      border-color: var(--color-top-accent);
+    }
+
+    .timeline-disclosure {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid var(--color-slate-200);
+      border-radius: var(--radius-card);
+      background: var(--bg-canvas-light);
+      transition: transform 0.16s ease, opacity 0.16s ease;
+    }
+
+    .timeline-disclosure[open] {
+      border-color: var(--color-top-accent);
+      background: var(--color-top-accent-soft);
+    }
+
+    .timeline-summary {
+      list-style: none;
+      display: grid;
+      grid-template-columns: minmax(170px, 195px) 1fr 34px;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 16px;
+      min-height: 82px;
+      cursor: pointer;
+      transition: transform 0.16s ease, opacity 0.16s ease;
+    }
+
+    .timeline-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .timeline-summary:hover {
+        background: var(--bg-surface-tint);
+      }
+
+      .timeline-disclosure[open] .timeline-summary:hover {
+        background: var(--color-top-accent-soft);
+      }
+    }
+
+    .timeline-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .timeline-year {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 400;
+      font-variant-numeric: tabular-nums;
+      color: var(--color-slate-600);
+      line-height: 1.35;
+    }
+
+    .timeline-role {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--color-navy);
+      line-height: 1.3;
+    }
+
+    .timeline-org {
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--color-navy);
+      line-height: 1.35;
+      justify-self: end;
+      text-align: right;
+    }
+
+    @media (min-width: 1024px) {
+      .timeline-org-link {
+        white-space: nowrap;
+      }
+    }
+
+    .timeline-org-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      color: var(--color-navy);
+      min-height: 44px;
+      padding: 4px 0;
+    }
+
+    .timeline-org-link .bi {
+      color: var(--color-slate-500);
+    }
+
+    .timeline-disclosure[open] .timeline-org-link .bi {
+      color: var(--color-top-accent-text);
+    }
+
+    .timeline-org-link:focus-visible {
+      color: var(--color-top-accent-text);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .timeline-org-link:hover {
+        color: var(--color-top-accent-text);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+    }
+
+    .timeline-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      justify-self: end;
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--color-slate-300);
+      background: var(--bg-canvas-light);
+      color: var(--color-navy);
+      transition: transform 0.16s ease, opacity 0.16s ease;
+    }
+
+    .timeline-toggle-btn .icon-open {
+      display: none;
+    }
+
+    .timeline-disclosure[open] .timeline-toggle-btn .icon-closed {
+      display: none;
+    }
+
+    .timeline-disclosure[open] .timeline-toggle-btn .icon-open {
+      display: inline-block;
+    }
+
+    .timeline-disclosure[open] .timeline-toggle-btn {
+      border-color: var(--color-top-accent-border);
+      color: var(--color-top-accent-text);
+    }
+
+    .timeline-panel {
+      position: absolute;
+      top: 0;
+      left: 56%;
+      width: 44%;
+      height: auto;
+      min-height: 0;
+      align-self: start;
+      border: 1px solid var(--border-hairline-dark);
+      border-radius: var(--radius-card);
+      background: linear-gradient(180deg, var(--color-navy) 0%, var(--color-navy-elevated) 100%);
+      color: var(--text-on-navy);
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 10px;
+      overflow: visible;
+    }
+
+    .timeline-panel-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--text-on-navy);
+    }
+
+    .timeline-panel-role {
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-on-navy-muted);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-on-navy);
+    }
+
+    .timeline-panel-section {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .timeline-panel-heading {
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--color-top-accent);
+      line-height: 1.3;
+    }
+
+    .timeline-list {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-on-navy);
+    }
+
+    /* 5. Stories (S04-S07) Horizontal Story Slider */
+    .story-slider {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .story-slider-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .story-counter {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--color-navy);
+      padding: 6px 14px;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--color-slate-300);
+      background: var(--bg-canvas-light);
+    }
+
+    .story-nav-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .story-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 8px 16px;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--color-slate-300);
+      background: var(--bg-canvas-light);
+      color: var(--color-navy);
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+    }
+
+    .story-nav-btn:focus-visible {
+      outline: 3px solid var(--color-navy);
+      outline-offset: 2px;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .story-nav-btn:hover:not(:disabled) {
+        border-color: var(--color-navy);
+        background: var(--bg-surface-tint);
+      }
+    }
+
+    .story-nav-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .story-viewport {
+      width: 100%;
+      overflow: hidden;
+      transition: height 0.25s ease;
+    }
+
+    html:not(.js) .story-viewport {
+      height: auto !important;
+      overflow: visible;
+    }
+
+    html:not(.js) .story-slider-bar,
+    html:not(.js) .story-dots {
+      display: none;
+    }
+
+    .story-track {
+      display: flex;
+      align-items: flex-start;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .story-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .story-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      min-width: 100%;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .story-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding-top: 4px;
+    }
+
+    .story-dot {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .story-dot-pill {
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      border: 1.5px solid #64748b;
+      background: #94a3b8;
+      transition: width 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .story-dot[aria-current="true"] .story-dot-pill {
+      width: 32px;
+      background: var(--color-top-accent);
+      border-color: var(--color-top-accent);
+    }
+
+    .story-title {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--color-navy);
+    }
+
+    .story-split {
+      display: grid;
+      grid-template-columns: 1.04fr 0.96fr;
+      gap: 24px;
+      align-items: center;
+      width: 100%;
+    }
+
+    @media (min-width: 1024px) {
+      #story-panel-4 .story-split {
+        grid-template-columns: 1fr 410px;
+      }
+    }
+
+    .story-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .story-visual-frame {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      height: auto;
+      min-height: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--color-slate-300);
+      background: var(--bg-canvas-light);
+      overflow: hidden;
+    }
+
+    .story-visual-frame--wide {
+      aspect-ratio: 16 / 10;
+    }
+
+    .story-visual-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .story-steps-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    /* 6. AI Team 4 Roles + Evidence Lightbox (S08) */
+    .ai-big-metric {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--color-top-accent);
+    }
+
+    .ai-team-subcards {
+      margin-top: 20px;
+    }
+
+    html:not(.js) .img-zoom-card {
+      cursor: default;
+    }
+
+    html:not(.js) .img-zoom-badge--js {
+      display: none;
+    }
+
+    .img-zoom-fallback {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--color-slate-300);
+      background: var(--bg-canvas-subtle);
+      color: var(--color-navy);
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .evidence-section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      border-top: 1px solid var(--color-slate-200);
+      padding-top: 24px;
+      margin-top: 24px;
+    }
+
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .evidence-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--bg-canvas-light);
+      border: 1px solid var(--color-slate-300);
+      border-radius: var(--radius-card);
+      padding: 16px;
+    }
+
+    .evidence-card--top {
+      border-color: var(--color-slate-300);
+    }
+
+    .evidence-title {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--color-navy);
+    }
+
+    .img-zoom-card {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 220px;
+      min-height: 44px;
+      border: 1px solid var(--color-slate-300);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      background: var(--bg-canvas-subtle);
+      cursor: zoom-in;
+      transition: transform 0.16s ease, opacity 0.16s ease;
+    }
+
+    .img-zoom-card:focus-visible {
+      border-color: var(--color-navy);
+    }
+
+    .evidence-card--top .img-zoom-card {
+      border-color: var(--color-top-accent-border);
+    }
+
+    .evidence-card--top .img-zoom-card:focus-visible {
+      border-color: var(--color-top-accent);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .img-zoom-card:hover {
+        border-color: var(--color-navy);
+      }
+
+      .evidence-card--top .img-zoom-card:hover {
+        border-color: var(--color-top-accent);
+      }
+    }
+
+    .img-zoom-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: left top;
+    }
+
+    .img-zoom-badge {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 6px 12px;
+      border-radius: var(--radius-card);
+      background: var(--color-navy);
+      color: var(--text-on-navy);
+      border: 1px solid var(--text-on-navy);
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .img-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(15, 23, 42, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .img-modal.is-open {
+      display: flex;
+    }
+
+    .img-modal-box {
+      width: min(1140px, 95vw);
+      max-height: 90dvh;
+      background: var(--bg-canvas-light);
+      border: 1px solid var(--color-slate-300);
+      border-radius: var(--radius-card);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .img-modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 18px;
+      border-bottom: 1px solid var(--color-slate-200);
+      background: var(--bg-canvas-subtle);
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--color-navy);
+    }
+
+    .img-modal-close {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 8px 16px;
+      border-radius: var(--radius-card);
+      background: var(--color-navy);
+      color: var(--text-on-navy);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .img-modal-body {
+      padding: 16px;
+      overflow-y: auto;
+      background: var(--bg-canvas-light);
+    }
+
+    .img-modal-body img {
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--color-slate-200);
+    }
+
+    /* 7. Goals Section — Editorial Thesis Split (Light Surface + 01-03 Hairline Row + Symmetrical Pair) */
+    .goals-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .goals-thesis {
+      background: var(--bg-canvas-light);
+      border: 1px solid var(--color-slate-300);
+      border-radius: var(--radius-card);
+      padding: 32px 36px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .goals-thesis-main {
+      border-left: 4px solid var(--color-top-accent);
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .goals-thesis-eyebrow {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--color-top-accent-text);
+      letter-spacing: 0.02em;
+    }
+
+    .goals-thesis-quote {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 600;
+      line-height: 1.38;
+      color: var(--color-navy);
+      max-width: 52ch;
+      text-wrap: balance;
+    }
+
+    .goals-thesis-context {
+      border-left: 1px solid var(--color-slate-300);
+      padding-left: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .goals-thesis-context-title {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--color-navy);
+    }
+
+    .goals-thesis-context-desc {
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+      color: var(--color-slate-700);
+      text-wrap: pretty;
+    }
+
+    .goals-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--color-slate-300);
+      border-bottom: 1px solid var(--color-slate-300);
+    }
+
+    .goals-pillar {
+      padding: 24px 24px 24px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .goals-pillar + .goals-pillar {
+      border-left: 1px solid var(--color-slate-300);
+      padding-left: 24px;
+    }
+
+    .goals-pillar:last-child {
+      padding-right: 0;
+    }
+
+    .goals-pillar-num {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--color-top-accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .goals-pillar-title {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--color-navy);
+      text-wrap: balance;
+    }
+
+    .goals-pillar-desc {
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+      color: var(--color-slate-700);
+      text-wrap: pretty;
+    }
+
+    .goals-visual-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .goals-visual-pair .story-visual-frame {
+      aspect-ratio: 4 / 3;
+      height: auto;
+    }
+
+    /* 8. Footer / Contact Section */
+    .site-footer {
+      background: linear-gradient(180deg, var(--color-navy) 0%, var(--color-navy-elevated) 100%);
+      color: var(--text-on-navy);
+      padding: 52px 0 36px;
+    }
+
+    .site-footer :focus-visible {
+      outline-color: var(--text-on-navy);
+    }
+
+    .footer-cta-card {
+      background: var(--color-navy-soft);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-card);
+      padding: 32px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .footer-cta-card .badge--top {
+      color: var(--color-top-accent);
+    }
+
+    .footer-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-title {
+      font-family: var(--font-display);
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--text-on-navy);
+    }
+
+    .footer-closing-note {
+      font-family: var(--font-body);
+      font-size: 18px;
+      color: var(--text-on-navy);
+      max-width: 64ch;
+    }
+
+    .footer-owner {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--color-top-accent);
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-family: var(--font-body);
+      font-size: 17px;
+      color: var(--text-on-navy);
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 6px 14px;
+      border-radius: var(--radius-card);
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--border-on-navy);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .contact-item .bi {
+      color: var(--color-top-accent);
+    }
+
+    .contact-link {
+      color: var(--text-on-navy);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      min-width: 44px;
+    }
+
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-bar {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--text-on-navy-muted);
+    }
+
+    .footer-back-top {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--border-on-navy);
+      color: var(--text-on-navy);
+      background: var(--color-navy-soft);
+      font-weight: 500;
+      transition: transform 0.16s ease, opacity 0.16s ease;
+    }
+
+    .footer-back-top:focus-visible {
+      background: var(--color-slate-700);
+      border-color: var(--text-on-navy);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .footer-back-top:hover {
+        background: var(--color-slate-700);
+        border-color: var(--text-on-navy);
+      }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1023px) {
+      .top-nav-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        position: relative;
+      }
+
+      .nav-scroll {
+        display: none;
+      }
+
+      .mobile-nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+
+      .mobile-resume-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 8px 14px;
+        border-radius: var(--radius-card);
+        background: var(--color-top-accent);
+        border: 1px solid var(--color-top-accent);
+        color: var(--text-on-navy);
+        font-family: var(--font-body);
+        font-size: 14.5px;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      .mobile-menu {
+        position: relative;
+      }
+
+      .mobile-menu-btn {
+        list-style: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 8px 12px;
+        border-radius: var(--radius-card);
+        border: 1px solid var(--color-slate-300);
+        background: var(--bg-canvas-light);
+        color: var(--color-navy);
+        font-family: var(--font-body);
+        font-size: 14.5px;
+        font-weight: 600;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+
+      .mobile-menu-btn::-webkit-details-marker {
+        display: none;
+      }
+
+      .mobile-menu-panel {
+        position: absolute;
+        right: 0;
+        top: calc(100% + 8px);
+        width: min(280px, calc(100vw - 36px));
+        max-height: calc(100dvh - 70px);
+        overflow-y: auto;
+        background: var(--bg-canvas-light);
+        border: 1px solid var(--color-slate-300);
+        border-radius: var(--radius-card);
+        padding: 8px;
+        z-index: 60;
+      }
+
+      .mobile-menu-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .mobile-menu-list a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 8px 12px;
+        border-radius: var(--radius-card);
+        font-family: var(--font-body);
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--color-navy);
+      }
+
+      .grid-2-equal {
+        grid-template-columns: 1fr;
+        align-items: start;
+      }
+
+      .hero-layout {
+        grid-template-columns: 1.02fr 0.98fr;
+        gap: 24px;
+      }
+
+      .story-split {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      #stories .story-visual-frame,
+      #ai-team .story-visual-frame {
+        max-width: 420px;
+        width: 100%;
+        margin-inline: auto;
+      }
+
+      .hero-title {
+        font-size: 38px;
+      }
+
+      .hero-role {
+        font-size: 28px;
+      }
+
+      .goals-thesis {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 26px 28px;
+      }
+
+      .goals-thesis-quote {
+        font-size: 22px;
+      }
+
+      .goals-thesis-context {
+        border-left: none;
+        border-top: 1px solid var(--color-slate-300);
+        padding-left: 0;
+        padding-top: 18px;
+      }
+
+      .goals-pillar {
+        padding: 20px 16px 20px 0;
+      }
+
+      .goals-pillar + .goals-pillar {
+        padding-left: 16px;
+      }
+
+      .stat-row {
+        padding: 16px 18px;
+      }
+
+      .stat-item {
+        padding-right: 12px;
+      }
+
+      .stat-item + .stat-item {
+        padding-left: 12px;
+      }
+
+      .stat-value {
+        font-size: 30px;
+      }
+
+      .stat-label {
+        font-size: 12.5px;
+        line-height: 1.35;
+      }
+
+      .snapshot-summary {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      .snapshot-total {
+        width: 100%;
+        justify-content: flex-start;
+        padding: 12px 16px;
+        font-size: 24px;
+      }
+
+      .snapshot-role-desc {
+        white-space: normal;
+      }
+
+      .story-steps-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-stage {
+        min-height: 0;
+      }
+
+      .timeline {
+        width: 100%;
+      }
+
+      .timeline-item,
+      .timeline-row-wrap {
+        align-items: flex-start;
+      }
+
+      .timeline-marker {
+        align-self: flex-start;
+        margin-top: 34px;
+      }
+
+      .timeline-panel {
+        position: static;
+        width: 100%;
+        margin-top: 10px;
+      }
+    }
+
+    @media (max-width: 1023px) and (max-height: 500px) {
+      .mobile-menu-panel {
+        width: min(440px, calc(100vw - 36px));
+      }
+
+      .mobile-menu-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .hero-layout,
+      .story-split {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .cover-visual-frame {
+        height: auto;
+        aspect-ratio: 4 / 3;
+      }
+
+      .story-visual-frame {
+        height: auto;
+        aspect-ratio: 4 / 3;
+      }
+
+      .goals-thesis {
+        padding: 22px 18px;
+      }
+
+      .goals-thesis-main {
+        padding-left: 16px;
+      }
+
+      .goals-thesis-quote {
+        font-size: 20px;
+      }
+
+      .goals-thesis-context-desc {
+        font-size: 15px;
+      }
+
+      .goals-pillars {
+        grid-template-columns: 1fr;
+        border-top: none;
+      }
+
+      .goals-pillar {
+        padding: 20px 0;
+        border-top: 1px solid var(--color-slate-300);
+      }
+
+      .goals-pillar + .goals-pillar {
+        border-left: none;
+        padding-left: 0;
+      }
+
+      .goals-visual-pair {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .hero-section {
+        padding: 36px 0;
+      }
+
+      .hero-title {
+        font-size: clamp(20px, 5.6vw, 25px);
+        white-space: nowrap;
+      }
+
+      .hero-role {
+        font-size: 26px;
+      }
+
+      .hero-subtitle {
+        font-size: 15px;
+      }
+
+      .stat-row {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 18px;
+      }
+
+      .stat-item {
+        padding-right: 0;
+      }
+
+      .stat-item + .stat-item {
+        border-left: none;
+        border-top: 1px solid var(--border-on-navy);
+        padding-left: 0;
+        padding-top: 16px;
+      }
+
+      .stat-value {
+        font-size: 34px;
+      }
+
+      .stat-label {
+        font-size: 14px;
+      }
+
+      .section {
+        padding: 40px 0;
+      }
+
+      .section-title {
+        font-size: 26px;
+      }
+
+      .section-subtitle,
+      .footer-closing-note {
+        font-size: 15px;
+      }
+
+      .snapshot-summary {
+        padding: 16px;
+      }
+
+      .snapshot-role {
+        flex-direction: column;
+        gap: 2px;
+        font-size: 13px;
+      }
+
+      .snapshot-role-name {
+        flex: none;
+        font-size: 15px;
+      }
+
+      .timeline-marker {
+        margin-top: 50px;
+      }
+
+      .timeline-summary {
+        grid-template-columns: 1fr 36px;
+        gap: 8px;
+        padding: 12px 14px;
+      }
+
+      .timeline-org {
+        grid-column: 1 / 2;
+        justify-self: start;
+        text-align: left;
+      }
+
+      .timeline-org-link {
+        justify-content: flex-start;
+      }
+
+      .timeline-toggle-btn {
+        grid-column: 2 / 3;
+        grid-row: 1 / 3;
+      }
+
+      .grid-2-equal,
+      .evidence-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions .btn-resume,
+      .hero-actions .btn-secondary-dark,
+      .footer-actions .btn-resume,
+      .footer-actions .btn-secondary-dark {
+        width: 100%;
+      }
+
+      .footer-cta-card {
+        padding: 22px 18px;
+      }
+
+      .contact-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+
+      .contact-item {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 12px 14px;
+        font-size: 14px;
+      }
+
+      .contact-link {
+        min-width: 44px;
+        overflow-wrap: anywhere;
+        min-height: 44px;
+      }
+
+      .story-nav-btn {
+        padding: 8px 12px;
+        font-size: 14px;
+      }
+    }
+
+    /* Reduced Motion: Disable all animations & transitions cleanly */
+    @media (prefers-reduced-motion: reduce) {
+      html,
+      .story-track {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <!-- 1. Sticky Header & Nav -->
+  <header class="top-nav" id="top-nav">
+    <div class="container top-nav-inner">
+      <a href="#hero" class="brand-mark">ทยากร ศรีเสริม</a>
+      <nav class="nav-scroll" aria-label="แถบนำทางหลัก">
+        <ul class="nav-links">
+          <li><a href="#hero" aria-current="location">หน้าแรก</a></li>
+          <li><a href="#snapshot">ประวัติย่อ</a></li>
+          <li><a href="#timeline">ประวัติ 5 ช่วง</a></li>
+          <li><a href="#stories">เรื่องเล่าการทำงาน</a></li>
+          <li><a href="#ai-team">ทีม AI 4 บทบาท</a></li>
+          <li><a href="#goals">เป้าหมายและบทบาท</a></li>
+          <li><a href="#contact">ติดต่อ</a></li>
+          <li><a class="nav-resume-link" href="assets/tayakorn-srisoem-pm-khaojai-it-resume.pdf" download="tayakorn-srisoem-pm-khaojai-it-resume.pdf">Resume</a></li>
+          <li><a class="nav-deck-link" href="https://loxman.github.io/presentation-tayakorn-pm/">เปิด Presentation</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-nav-actions">
+        <a class="mobile-resume-link" href="assets/tayakorn-srisoem-pm-khaojai-it-resume.pdf" download="tayakorn-srisoem-pm-khaojai-it-resume.pdf">Resume</a>
+        <details class="mobile-menu" id="mobile-menu">
+          <summary class="mobile-menu-btn">เมนู ☰</summary>
+          <div class="mobile-menu-panel">
+            <ul class="mobile-menu-list">
+              <li><a href="#hero">หน้าแรก</a></li>
+              <li><a href="#snapshot">ประวัติย่อ</a></li>
+              <li><a href="#timeline">ประวัติ 5 ช่วง</a></li>
+              <li><a href="#stories">เรื่องเล่าการทำงาน</a></li>
+              <li><a href="#ai-team">ทีม AI 4 บทบาท</a></li>
+              <li><a href="#goals">เป้าหมายและบทบาท</a></li>
+              <li><a href="#contact">ติดต่อ</a></li>
+              <li><a href="https://loxman.github.io/presentation-tayakorn-pm/">เปิด Presentation</a></li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- 2. Hero Navy (S01) -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-main">
+        <div class="hero-layout">
+          <div class="hero-copy hero-anim-1">
+            <h1 id="hero-heading" class="hero-title">ทยากร ศรีเสริม (ท็อป)</h1>
+            <p class="hero-role">Project Manager</p>
+            <p class="hero-subtitle">ผมวัดว่างานสำเร็จจากคนที่ใช้มัน ว่าเขาทำงานได้ง่ายขึ้นและ<span class="nowrap">เร็วขึ้นไหม</span></p>
+            <div class="hero-actions">
+              <a class="btn-resume" href="assets/tayakorn-srisoem-pm-khaojai-it-resume.pdf" download="tayakorn-srisoem-pm-khaojai-it-resume.pdf">
+                <span>ดาวน์โหลด Resume (PDF)</span>
+              </a>
+              <a class="btn-secondary-dark" href="https://loxman.github.io/presentation-tayakorn-pm/">
+                <span>เปิด Presentation (11 หน้า)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="cover-visual-frame hero-anim-2">
+            <img
+              class="cover-visual-img"
+              src="assets/s01-pm-workspace-codex.png"
+              alt="ภาพประกอบทีมวางแผนโครงการกับกระดานงานและแผนเวลา"
+              width="1448"
+              height="1086"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+
+        <div class="stat-row hero-anim-3" aria-label="ตัวเลขสำคัญจากประสบการณ์">
+          <div class="stat-item">
+            <span class="stat-value">11+ ปี</span>
+            <span class="stat-label">สายซอฟต์แวร์จาก Dev สู่&nbsp;PM</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">3 โครงการ</span>
+            <span class="stat-label">คุมพร้อมกันและทีมกว่า <span class="nowrap">30&nbsp;คน</span></span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">5 วัน</span>
+            <span class="stat-label">ลดเวลาเอกสารส่งมอบจาก <span class="nowrap">30&nbsp;วัน</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Snapshot (S02) -->
+    <section id="snapshot" class="section section--subtle" aria-labelledby="snapshot-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="snapshot-heading" class="section-title">ประวัติโดยย่อ</h2>
+        </div>
+
+        <div class="snapshot-summary reveal">
+          <div class="snapshot-total">รวม 11 ปี</div>
+          <ul class="snapshot-roles">
+            <li class="snapshot-role">
+              <span class="snapshot-role-name">PM (6 ปี)</span>
+              <span class="snapshot-role-desc">วางแผน คุมขอบเขต งบ ความเสี่ยง และพาทีมส่งมอบถึง UAT</span>
+            </li>
+            <li class="snapshot-role">
+              <span class="snapshot-role-name">SA (2 ปี)</span>
+              <span class="snapshot-role-desc">วิเคราะห์ความต้องการ ออกแบบฐานข้อมูล/ER และจัดทำ FSD</span>
+            </li>
+            <li class="snapshot-role">
+              <span class="snapshot-role-name">Dev (3 ปี)</span>
+              <span class="snapshot-role-desc">พัฒนาซอฟต์แวร์และฐานข้อมูลเชิงสัมพันธ์ตามแบบระบบ</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="grid-2-equal reveal">
+          <article class="box">
+            <span class="badge">ผลงาน 4 กลุ่มหลัก</span>
+            <h3 class="box-heading">ระบบองค์กรที่ส่งมอบจริง</h3>
+            <ul class="box-list">
+              <li>ระบบ WMS ให้รัฐวิสาหกิจทั่วประเทศ</li>
+              <li>Logistics Platform ให้โรงงานอุตสาหกรรม</li>
+              <li>ระบบสื่อสารให้ธนาคารในไทย</li>
+              <li>Seller Portal และระบบจัดการคำสั่งซื้อให้สตาร์ตอัป</li>
+            </ul>
+          </article>
+
+          <article class="box box--top-warm">
+            <span class="badge badge--top">สไตล์การทำงานของผม</span>
+            <h3 class="box-heading">แนวทางการทำงานร่วมกับทีม</h3>
+            <p class="snapshot-quote">เล่นเป็นเล่น จริงจังเป็นจริงจัง ไม่ปล่อยอะไรง่ายๆ วางแนวทางแก้ปัญหาให้ทีมทำงานง่ายขึ้น เร็วขึ้น และ<span class="nowrap">ส่งมอบตามแผน</span></p>
+            <p class="snapshot-frame"><strong>กรอบงาน:</strong> Agile (Scrum), Waterfall และแบบผสม พร้อมจัดทำ WBS ประเมินความเสี่ยง <span class="nowrap">และคุม UAT</span></p>
+          </article>
+
+          <article class="box">
+            <span class="badge">เครื่องมือและเทคโนโลยี</span>
+            <h3 class="box-heading">เครื่องมือ PM, AI และพื้นฐานเทคนิค</h3>
+            <ul class="kv-list">
+              <li><span class="kv-label">เครื่องมือ PM:</span> Jira, Confluence, ClickUp, Asana, Excel</li>
+              <li><span class="kv-label">เครื่องมือ AI:</span> Claude, ChatGPT, Gemini, Codex</li>
+              <li><span class="kv-label">พื้นฐานเทคนิค:</span> Java, Spring Boot, Angular, TypeScript, Go, SQL</li>
+            </ul>
+          </article>
+
+          <article class="box">
+            <span class="badge">พื้นฐานการศึกษาและภาษา</span>
+            <h3 class="box-heading">วุฒิการศึกษาและการสื่อสาร</h3>
+            <ul class="kv-list">
+              <li><span class="kv-label">การศึกษา:</span> วท.บ. วิศวกรรมซอฟต์แวร์ คณะวิทยาการสารสนเทศ มหาวิทยาลัยบูรพา</li>
+              <li><span class="kv-label">ภาษา:</span> ไทย (ภาษาแม่) และอังกฤษ (สื่อสารกับผู้บริหารได้)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Timeline 5 Real Periods (S03) -->
+    <section id="timeline" class="section" aria-labelledby="timeline-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="timeline-heading" class="section-title">เส้นทางสายงาน 5 ช่วง<span class="nowrap">จริงจาก Resume</span></h2>
+        </div>
+
+        <p class="timeline-hint">
+          <svg class="bi bi-chevron-down" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg>
+          <span>กดที่แถวด้านซ้ายเพื่อสลับดูรายละเอียดผลงานแต่ละช่วง</span>
+        </p>
+
+        <div class="timeline-stage reveal">
+          <ol class="timeline" id="career-timeline">
+            <li class="timeline-rail-progress" aria-hidden="true"></li>
+
+            <li class="timeline-item">
+              <div class="timeline-row-wrap">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <details class="timeline-disclosure" name="career-timeline" open>
+                  <summary class="timeline-summary">
+                    <div class="timeline-left">
+                      <span class="timeline-year">ก.ค. 2026 - ปัจจุบัน</span>
+                      <span class="timeline-role">Project Manager</span>
+                    </div>
+                    <span class="timeline-org">
+                      <a class="timeline-org-link" href="https://www.clicknext.com/" target="_blank" rel="noopener">
+                        <span>ClickNext Company Limited</span>
+                        <svg class="bi bi-box-arrow-up-right" width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"/><path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/></svg>
+                      </a>
+                    </span>
+                    <span class="timeline-toggle-btn" aria-hidden="true">
+                      <svg class="bi bi-chevron-down icon-closed" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg>
+                      <svg class="bi bi-chevron-right icon-open" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/></svg>
+                    </span>
+                  </summary>
+                  <div class="timeline-panel">
+                    <h3 class="timeline-panel-title">Project Manager</h3>
+                    <p class="timeline-panel-role">ClickNext Company Limited <span class="nowrap">(ก.ค. 2026 - ปัจจุบัน)</span></p>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Job Responsibility</h4>
+                      <ul class="timeline-list">
+                        <li>เก็บความต้องการจากผู้เกี่ยวข้องเพื่อกำหนดขอบเขต งานส่งมอบ การจัดสรรทรัพยากร แผนงานหลัก และงบประมาณ</li>
+                        <li>นำทีมวิศวกรรมและทีมส่งมอบข้ามสายงาน สนับสนุนทั้งทีมเทคนิคและทีมธุรกิจในงานหลักและงานเร่งด่วนเชิงกลยุทธ์</li>
+                        <li>จัดทำรายงานความคืบหน้า, status dashboard, สรุปงบ, risk/issue log, SRS/FSD, architecture diagram, เอกสารเทคนิค และ MOM ด้วย multi-agent workflows และ AI</li>
+                        <li>ประเมินความเสี่ยง ปัญหา และความคลาดเคลื่อนของขอบเขตงาน รับฟัง feedback ผู้ใช้ และรักษาคุณภาพซอฟต์แวร์ตลอดรอบการ<span class="nowrap">ทดสอบและส่งมอบ</span></li>
+                      </ul>
+                    </div>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Achievement</h4>
+                      <ul class="timeline-list">
+                        <li>วางและรันระบบ Multi-Agent AI Workflows เป็นทีมเสมือนผลิตรายงาน งานนำเสนอ และเอกสารส่งมอบจนผ่าน client sign-off ลดเวลาจาก 1 เดือนเหลือไม่เกิน 5 วัน <span class="nowrap">(~7 เล่มหลัก)</span> และปรับให้อ่านเป็นธรรมชาติ<span class="nowrap">ไม่ดูเหมือน AI ทำ</span></li>
+                        <li>นำทีมพัฒนาซอฟต์แวร์ด้วย AI agents ในกระบวนการทำงานด้านวิศวกรรม</li>
+                      </ul>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <div class="timeline-row-wrap">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <details class="timeline-disclosure" name="career-timeline">
+                  <summary class="timeline-summary">
+                    <div class="timeline-left">
+                      <span class="timeline-year">มิ.ย. 2023 - มิ.ย. 2026</span>
+                      <span class="timeline-role">Project Manager</span>
+                    </div>
+                    <span class="timeline-org">
+                      <a class="timeline-org-link" href="https://www.softsquaregroup.com/" target="_blank" rel="noopener">
+                        <span>Primesoft International Company Limited</span>
+                        <svg class="bi bi-box-arrow-up-right" width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"/><path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/></svg>
+                      </a>
+                    </span>
+                    <span class="timeline-toggle-btn" aria-hidden="true">
+                      <svg class="bi bi-chevron-down icon-closed" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg>
+                      <svg class="bi bi-chevron-right icon-open" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/></svg>
+                    </span>
+                  </summary>
+                  <div class="timeline-panel">
+                    <h3 class="timeline-panel-title">Project Manager</h3>
+                    <p class="timeline-panel-role">Primesoft International Company Limited <span class="nowrap">(มิ.ย. 2023 - มิ.ย. 2026)</span></p>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Job Responsibility</h4>
+                      <ul class="timeline-list">
+                        <li>ประสานทีมพัฒนาข้ามสายงานและพาร์ทเนอร์ภายนอก ส่งมอบระบบองค์กรตรงเวลา อยู่ในงบ และตรง<span class="nowrap">ความต้องการหลัก</span></li>
+                        <li>จัดทำแผนหลักและ Work Breakdown Structure (WBS) ติดตาม milestone, dependency และ <span class="nowrap">critical path</span></li>
+                        <li>ทำรายงานสถานะผู้บริหาร สรุปงบ/กำหนดการ และ milestone dashboard พร้อมยกระดับความเสี่ยง<span class="nowrap">และแผนรับมือ</span></li>
+                        <li>วางมาตรฐานเอกสารโครงการครบวงจร ตั้งแต่ sign-off ความต้องการจนถึง UAT และ<span class="nowrap">ส่งมอบใช้งานจริง</span></li>
+                        <li>แนะนำทีมปรับปรุงกระบวนการและ Agile โดยใช้ feedback ผู้ใช้จริงพัฒนาหลังขึ้นระบบและยกระดับคุณภาพส่งมอบ</li>
+                      </ul>
+                    </div>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Achievement</h4>
+                      <ul class="timeline-list">
+                        <li>ส่งมอบระบบบริหารคลังสินค้า (WMS) ระดับประเทศให้รัฐวิสาหกิจ<span class="nowrap">ทั่วประเทศไทย</span></li>
+                        <li>บริหารโครงการองค์กรพร้อมกันสูงสุด 3 โครงการภายในกำหนดเวลา พร้อมนำทีมข้ามสายงาน<span class="nowrap">กว่า 30 คน</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <div class="timeline-row-wrap">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <details class="timeline-disclosure" name="career-timeline">
+                  <summary class="timeline-summary">
+                    <div class="timeline-left">
+                      <span class="timeline-year">ก.ย. 2022 - มิ.ย. 2023</span>
+                      <span class="timeline-role">Technical Lead</span>
+                    </div>
+                    <span class="timeline-org">
+                      <a class="timeline-org-link" href="https://www.mologtech.com/" target="_blank" rel="noopener">
+                        <span>Defense Me Co., Ltd.</span>
+                        <svg class="bi bi-box-arrow-up-right" width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"/><path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/></svg>
+                      </a>
+                    </span>
+                    <span class="timeline-toggle-btn" aria-hidden="true">
+                      <svg class="bi bi-chevron-down icon-closed" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg>
+                      <svg class="bi bi-chevron-right icon-open" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/></svg>
+                    </span>
+                  </summary>
+                  <div class="timeline-panel">
+                    <h3 class="timeline-panel-title">Technical Lead</h3>
+                    <p class="timeline-panel-role">Defense Me Co., Ltd. <span class="nowrap">(ก.ย. 2022 - มิ.ย. 2023)</span></p>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Job Responsibility</h4>
+                      <ul class="timeline-list">
+                        <li>บริหารทีมวิศวกรรมข้ามสายงาน ได้แก่ Software Engineers, Business Analysts, Architecture Designers, QA <span class="nowrap">และ UX/UI</span></li>
+                        <li>สนับสนุนทีมวิศวกรรมดำเนินงานตามแผนส่งมอบ แก้ไขคอขวดทางเทคนิค และส่งมอบงาน<span class="nowrap">ตามข้อตกลง</span></li>
+                        <li>ร่วมกับ PM และที่ปรึกษาธุรกิจแปลง workflow โลจิสติกส์โรงงานอุตสาหกรรมที่ซับซ้อนเป็นซอฟต์แวร์หลัก</li>
+                        <li>ประเมินผลงานทีม ทำ technical review และกำหนดมาตรฐานโค้ดกับ<span class="nowrap">สถาปัตยกรรมระบบ</span></li>
+                        <li>บริหารรอบ sprint และจังหวะการส่งมอบของทีมด้วยกรอบ <span class="nowrap">Agile with Scrum</span></li>
+                      </ul>
+                    </div>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Achievement</h4>
+                      <ul class="timeline-list">
+                        <li>ส่งมอบแพลตฟอร์มโลจิสติกส์ครบวงจร (End-to-End Logistics Platform) ให้โรงงานอุตสาหกรรมการผลิต</li>
+                        <li>สร้างและโค้ชทีม cross-function ให้ทำงานบนกรอบ <span class="nowrap">Agile with Scrum</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <div class="timeline-row-wrap">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <details class="timeline-disclosure" name="career-timeline">
+                  <summary class="timeline-summary">
+                    <div class="timeline-left">
+                      <span class="timeline-year">ก.ย. 2021 - ก.ย. 2022</span>
+                      <span class="timeline-role">Technical <span class="nowrap">Project Manager</span></span>
+                    </div>
+                    <span class="timeline-org">
+                      <a class="timeline-org-link" href="https://canscloud.com/" target="_blank" rel="noopener">
+                        <span>CANS Communication Co., Ltd.</span>
+                        <svg class="bi bi-box-arrow-up-right" width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"/><path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/></svg>
+                      </a>
+                    </span>
+                    <span class="timeline-toggle-btn" aria-hidden="true">
+                      <svg class="bi bi-chevron-down icon-closed" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg>
+                      <svg class="bi bi-chevron-right icon-open" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/></svg>
+                    </span>
+                  </summary>
+                  <div class="timeline-panel">
+                    <h3 class="timeline-panel-title">Technical Project&nbsp;Manager</h3>
+                    <p class="timeline-panel-role">CANS Communication Co., Ltd. <span class="nowrap">(ก.ย. 2021 - ก.ย. 2022)</span></p>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Job Responsibility</h4>
+                      <ul class="timeline-list">
+                        <li>กำหนดขอบเขตโครงการ วัตถุประสงค์ทางเทคนิค และข้อกำหนดสถาปัตยกรรมสำหรับระบบสื่อสาร<span class="nowrap">ระดับองค์กร</span></li>
+                        <li>เก็บ brief เชิงลึกจากลูกค้าองค์กรและชี้แจงรายละเอียดความต้องการทั้ง functional <span class="nowrap">และ non-functional</span></li>
+                        <li>จัดทำและบริหารแผนงาน WBS อย่างละเอียด การจัดสรรทรัพยากร และ<span class="nowrap">แผนปฏิบัติงาน</span></li>
+                        <li>นำเสนอความคืบหน้าเชิงกลยุทธ์ การประเมินความเสี่ยง และรายงาน milestone ต่อผู้เกี่ยวข้องฝ่ายลูกค้า</li>
+                        <li>จัดทำและดูแลเอกสารกำกับดูแลโครงการและเอกสาร<span class="nowrap">ทางเทคนิค</span></li>
+                      </ul>
+                    </div>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Achievement</h4>
+                      <ul class="timeline-list">
+                        <li>ส่งมอบแพลตฟอร์มสื่อสารระบบสำคัญ (Communication Platforms) ให้ธนาคารใหญ่ของไทย และแพลตฟอร์มขนส่ง (Delivery Platforms) <span class="nowrap">ทั่วประเทศ</span></li>
+                        <li>สร้างและโค้ชทีมเทคนิคให้ทำงานบนกรอบ <span class="nowrap">Agile with Scrum</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <div class="timeline-row-wrap">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <details class="timeline-disclosure" name="career-timeline">
+                  <summary class="timeline-summary">
+                    <div class="timeline-left">
+                      <span class="timeline-year">ก.ย. 2015 - ก.ย. 2021</span>
+                      <span class="timeline-role">System Analyst <span class="nowrap">&amp; Developer</span></span>
+                    </div>
+                    <span class="timeline-org">
+                      <a class="timeline-org-link" href="https://www.softsquaregroup.com/" target="_blank" rel="noopener">
+                        <span>Soft Square Group of&nbsp;Companies</span>
+                        <svg class="bi bi-box-arrow-up-right" width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"/><path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"/></svg>
+                      </a>
+                    </span>
+                    <span class="timeline-toggle-btn" aria-hidden="true">
+                      <svg class="bi bi-chevron-down icon-closed" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg>
+                      <svg class="bi bi-chevron-right icon-open" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/></svg>
+                    </span>
+                  </summary>
+                  <div class="timeline-panel">
+                    <h3 class="timeline-panel-title">System Analyst <span class="nowrap">&amp; Developer</span></h3>
+                    <p class="timeline-panel-role">Soft Square Group of Companies <span class="nowrap">(ก.ย. 2015 - ก.ย. 2021)</span></p>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Job Responsibility</h4>
+                      <ul class="timeline-list">
+                        <li>วิเคราะห์ความต้องการทางธุรกิจที่ซับซ้อนและจัดทำเอกสาร Functional Specification <span class="nowrap">Documents (FSD)</span></li>
+                        <li>ออกแบบโครงสร้างฐานข้อมูลเชิงสัมพันธ์ (Relational Database) สถาปัตยกรรมระบบ ER Diagram <span class="nowrap">และ workflow</span></li>
+                        <li>ร่วมงานกับทีมพัฒนาและ QA เพื่อตรวจสอบความเป็นไปได้ทางเทคนิค ความถูกต้องของข้อมูล และการออกแบบระบบ</li>
+                        <li>ดำเนินการ User Acceptance Testing (UAT) และประสานงานลูกค้าโดยตรงเพื่อยืนยันว่าระบบ<span class="nowrap">ตอบโจทย์ธุรกิจ</span></li>
+                      </ul>
+                    </div>
+                    <div class="timeline-panel-section">
+                      <h4 class="timeline-panel-heading">Achievement</h4>
+                      <ul class="timeline-list">
+                        <li>ส่งมอบแพลตฟอร์ม Seller Portal และ Order Management ที่รองรับการขยายตัวให้บริษัท<span class="nowrap">สตาร์ทอัพไทย</span></li>
+                        <li>สอนงานและถ่ายทอดความรู้ทางเทคนิคให้ Junior Developers ภายในทีม</li>
+                      </ul>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Stories 4 Lessons (S04-S07) Horizontal Story Slider -->
+    <section id="stories" class="section section--subtle" aria-labelledby="stories-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="stories-heading" class="section-title">เรื่องเล่าการทำงาน 4 บทเรียน</h2>
+        </div>
+
+        <div class="story-slider reveal" id="story-slider" role="region" aria-roledescription="carousel" aria-label="เรื่องเล่าการทำงาน 4 บทเรียน">
+          <div class="story-slider-bar">
+            <span class="story-counter" id="story-counter" aria-live="polite">01 / 04</span>
+            <div class="story-nav-group">
+              <button type="button" class="story-nav-btn" id="story-prev" aria-label="เรื่องก่อนหน้า">← ก่อนหน้า</button>
+              <button type="button" class="story-nav-btn" id="story-next" aria-label="เรื่องถัดไป">ถัดไป →</button>
+            </div>
+          </div>
+
+          <div class="story-viewport" id="story-viewport">
+            <div class="story-track" id="story-track" tabindex="0">
+            <!-- S04 -->
+            <article class="story-slide" id="story-panel-1" aria-label="1. จาก dev สู่คนวางแผน">
+              <h3 class="story-title">1. จาก dev สู่คนวางแผน</h3>
+              <div class="story-split">
+                <div class="story-col">
+                  <div class="box">
+                    <span class="badge">เส้นทาง 11 ปี</span>
+                    <p class="box-text">Developer, System Analyst, Technical Lead, Project Manager</p>
+                  </div>
+                  <div class="box box--top">
+                    <span class="badge badge--top">จุดเปลี่ยน</span>
+                    <p class="box-text">ตอนเป็น SA ผมต้องคุมแผนของทีมไปด้วย ทำให้รู้ว่าชอบการวางแผนกลยุทธ์ของทีมมากกว่าเขียนโค้ดเอง และชอบดูแลทีมให้ทำงานร่วมกัน แก้ปัญหาให้คนอื่นจน<span class="nowrap">ส่งมอบได้ตามแผน</span></p>
+                  </div>
+                  <div class="box">
+                    <span class="badge">มุมมองจากทีม</span>
+                    <p class="box-text">เพื่อนร่วมงานมักบอกว่าผมจริงจัง ละเอียด ไม่ปล่อยอะไรง่ายๆ ตั้งใจให้งานออกมาดีทุกทาง เล่นเป็นเล่น จริงจังเป็นจริงจัง และหาทางให้ทีมทำงานง่ายขึ้นและเร็วขึ้น</p>
+                  </div>
+                </div>
+                <div class="story-visual-frame">
+                  <img class="story-visual-img" src="assets/s03-dev-to-plan-codex.png" alt="ภาพประกอบเส้นทางจาก Developer สู่ Project Manager" width="1448" height="1086" />
+                </div>
+              </div>
+            </article>
+
+            <!-- S05 -->
+            <article class="story-slide" id="story-panel-2" aria-label="2. โครงการที่สอนผมมากที่สุด">
+              <h3 class="story-title">2. โครงการที่สอนผมมากที่สุด</h3>
+              <div class="story-split">
+                <div class="story-col">
+                  <div class="box">
+                    <span class="badge">ภาพรวมโครงการ</span>
+                    <p class="box-text">ระบบคลังสินค้า (WMS) ของรัฐวิสาหกิจ ใช้ทั่วประเทศ คุมพร้อมกัน 3 โครงการ และดูแลทีม<span class="nowrap">กว่า 30&nbsp;คน</span></p>
+                  </div>
+                  <div class="box">
+                    <span class="badge">ความท้าทายและวิธีรับมือ</span>
+                    <ul class="box-list">
+                      <li>ธุรกิจของลูกค้าต่างจากงานคลังทั่วไป และต้องทำให้ vendor หลักกับลูกค้าทำงานด้วยกันได้<span class="nowrap">จนส่งมอบ</span></li>
+                      <li>เมื่อลูกค้าขอเปลี่ยนกลางทาง ผมบอกผลกระทบต่อเวลาและส่วนอื่นของระบบก่อน ถ้ากระทบมากก็ต่อรองเวลาส่ง <span class="nowrap">ถ้ากระทบน้อยก็รับไว้</span></li>
+                    </ul>
+                  </div>
+                  <div class="box box--top">
+                    <span class="badge badge--top">บทเรียนสำคัญ</span>
+                    <p class="box-text">ถ้าย้อนกลับไปได้ ผมจะผูกความต้องการทุกข้อกับขอบเขต TOR ตั้งแต่ต้น เพราะตอนตรวจรับ ลูกค้าตรวจตาม TOR</p>
+                  </div>
+                </div>
+                <div class="story-visual-frame">
+                  <img class="story-visual-img" src="assets/s03-wms-warehouse.jpg" alt="ภาพประกอบระบบคลังสินค้า WMS ของรัฐวิสาหกิจ" width="1200" height="900" />
+                </div>
+              </div>
+            </article>
+
+            <!-- S06 -->
+            <article class="story-slide" id="story-panel-3" aria-label="3. สองวันก่อนส่งงาน UAT">
+              <h3 class="story-title">3. สองวันก่อนส่งงาน UAT</h3>
+              <div class="story-steps-3">
+                <div class="box">
+                  <span class="badge">ขั้นที่ 1 เหตุการณ์</span>
+                  <p class="box-text">ตอน UAT ผู้บริหารกับฝ่ายปฏิบัติการต้องการไม่ตรงกัน และลูกค้ายังต้องการทั้งของเดิมและของใหม่ให้ทันรอบ UAT ใน 1-2 วัน เกิดแรงกดดันทั้งจากลูกค้าและ vendor</p>
+                </div>
+                <div class="box">
+                  <span class="badge">ขั้นที่ 2 การตัดสินใจ</span>
+                  <p class="box-text">ผมพาทีมพัฒนาเข้าไปฟังลูกค้าด้วยกัน แล้วกลับมาจัดลำดับงานใหม่ ทั้งแก้ issue และทำ feature ใหม่ คุยแผนกับทีมให้เข้าใจตรงกัน พร้อมให้ทีม support ช่วยทำงานควบคู่กันไป</p>
+                </div>
+                <div class="box">
+                  <span class="badge">ขั้นที่ 3 ผลลัพธ์</span>
+                  <p class="box-text">แม้ยังไม่สมบูรณ์ 100% แต่เป็นจุดที่ดีที่สุดที่ทีม lead และ senior ส่งได้จริง ผมรับปากลูกค้าว่าจะแก้ให้ครบและขอแบ่งส่งเป็นเฟส ลูกค้ายอมรับ</p>
+                </div>
+              </div>
+              <div class="box box--top">
+                <span class="badge badge--top">จุดเปลี่ยนของเหตุการณ์</span>
+                <p class="box-text">การพาทีมพัฒนาเข้าไปฟังลูกค้าด้วยกัน ทำให้ทีมเข้าใจสถานการณ์และพร้อมช่วยกันจัดลำดับงานใหม่จนส่งมอบได้ตามที่รับปาก</p>
+              </div>
+            </article>
+
+            <!-- S07 -->
+            <article class="story-slide" id="story-panel-4" aria-label="4. ครั้งที่ผมไม่ได้ตรวจเอง">
+              <h3 class="story-title">4. ครั้งที่ผมไม่ได้ตรวจเอง</h3>
+              <div class="story-split">
+                <div class="story-col">
+                  <div class="box">
+                    <span class="badge">ก่อน</span>
+                    <p class="box-text">ผมเชื่อรายงานโดยไม่ตรวจและไว้ใจทีมเพราะเคยเห็นฝีมือกันมาก่อน แต่คนเราเปลี่ยนแปลงได้ ปัญหาจึงมาเกิดวันรวมเล่มจากหลายทีม ทั้งเอกสารของแต่ละระบบที่ไม่สอดคล้องกัน การออกแบบที่ไม่จบกระบวนการ และความเข้าใจผิด ตอนนั้นแก้ไม่ทันแล้ว จึงส่งไปก่อนและยอมรับกับลูกค้า</p>
+                  </div>
+                  <div class="box box--top">
+                    <span class="badge badge--top">หลัง</span>
+                    <p class="box-text">ผมปรับวิธีทำงานใหม่ ตรวจงานจริงตั้งแต่เนิ่นๆ และให้แก้ไขตั้งแต่เนิ่นๆ</p>
+                  </div>
+                </div>
+                <div class="story-visual-frame">
+                  <img class="story-visual-img" src="assets/s07-before-after-check-codex.png" alt="ภาพประกอบบทเรียนการตรวจงานจริงตั้งแต่เนิ่นๆ เทียบก่อนและหลัง" width="1448" height="1086" />
+                </div>
+              </div>
+            </article>
+            </div>
+          </div>
+
+          <div class="story-dots" role="tablist" aria-label="ตัวบอกตำแหน่งเรื่องเล่า">
+            <button type="button" class="story-dot" data-story-dot="0" aria-label="เรื่องที่ 1: จาก dev สู่คนวางแผน" aria-current="true"><span class="story-dot-pill" aria-hidden="true"></span></button>
+            <button type="button" class="story-dot" data-story-dot="1" aria-label="เรื่องที่ 2: โครงการที่สอนผมมากที่สุด" aria-current="false"><span class="story-dot-pill" aria-hidden="true"></span></button>
+            <button type="button" class="story-dot" data-story-dot="2" aria-label="เรื่องที่ 3: สองวันก่อนส่งงาน UAT" aria-current="false"><span class="story-dot-pill" aria-hidden="true"></span></button>
+            <button type="button" class="story-dot" data-story-dot="3" aria-label="เรื่องที่ 4: ครั้งที่ผมไม่ได้ตรวจเอง" aria-current="false"><span class="story-dot-pill" aria-hidden="true"></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. AI Team 4 Roles + Evidence Lightbox (S08) -->
+    <section id="ai-team" class="section" aria-labelledby="ai-team-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="ai-team-heading" class="section-title">ผมใช้บทเรียนนั้นกับทีม AI 4 บทบาท</h2>
+        </div>
+
+        <div class="story-split reveal">
+          <div class="story-col">
+            <div class="box box--top">
+              <span class="badge badge--top">ผลลัพธ์จากงานจริง</span>
+              <p class="ai-big-metric">เอกสารส่งมอบ 30 วัน เหลือไม่เกิน 5 วัน</p>
+              <p class="box-text">โครงการล่าสุดใช้ไปราว 7 เล่ม ไม่นับรายงานการประชุม เช่น SRS, Technical Specification, แผนโครงการ และรายงานความคืบหน้า</p>
+            </div>
+
+            <div class="box box--subtle">
+              <span class="badge">แนวคิดการใช้งาน AI</span>
+              <p class="box-text">ก่อนมีทีม AI ผมต้องเตรียมเอกสารอย่างน้อย 1 เดือนล่วงหน้า ช่วงแรก AI ก็ใช้เวลานานกว่าจะปรับให้คุ้นมือและทำเอกสารให้อ่านแล้วไม่เหมือน AI ทำ ผมมอง AI เหมือนเด็กใหม่ที่เก่งแต่ไม่รู้บริบทงาน จึงทำให้ดูก่อน เอาตัวอย่างจริงให้วิเคราะห์ ให้ทำงานและเริ่มตรวจทีละจุด รวมถึงให้ AI วางแผนตรวจงานของตัวเองก่อนส่งมาให้ตรวจ และทำให้คนที่ยังไม่เชื่อในทีมเห็นว่ามันช่วยงานได้จริง</p>
+            </div>
+          </div>
+
+          <div class="story-visual-frame">
+            <img class="story-visual-img" src="assets/s08-ai-4roles-codex.png" alt="ภาพประกอบระบบทีม AI 4 บทบาท: วางแผน ทำ ตรวจ และคนตัดสินสุดท้าย" />
+          </div>
+        </div>
+
+        <div class="grid-2-equal ai-team-subcards reveal">
+          <div class="box box--subtle">
+            <span class="badge">ระบบ 4 บทบาท</span>
+            <p class="box-text">งานแบ่ง 4 บทบาท: วางแผน ทำ ตรวจ <span class="nowrap">และคนตัดสินสุดท้าย</span></p>
+          </div>
+          <div class="box box--subtle">
+            <span class="badge">ความปลอดภัยข้อมูล</span>
+            <p class="box-text">ข้อมูลลูกค้าไม่ถูกส่งเข้า AI สาธารณะ</p>
+          </div>
+        </div>
+
+        <div class="evidence-section reveal">
+          <span class="badge badge--top">หลักฐานหน้าจอจริง (กดที่ภาพเพื่อขยาย)</span>
+          <div class="evidence-grid">
+            <div class="evidence-card evidence-card--top">
+              <h3 class="evidence-title">บทบาทคนตัดสินสุดท้าย: ท็อปสั่งโจทย์และตัดสิน<span class="nowrap">ขั้นสุดท้าย</span></h3>
+              <button type="button" class="img-zoom-card" data-lightbox-open="1" aria-label="ขยายภาพบทบาทคนตัดสินสุดท้าย: รายการตัดสินของท็อปใน Orca">
+                <img src="assets/06-orca-decisions.jpg" alt="หลักฐานหน้าจอรายการตัดสินของท็อปใน Orca" />
+                <span class="img-zoom-badge img-zoom-badge--js">
+                  <svg class="bi bi-arrows-angle-expand" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.828 10.172a.5.5 0 0 0-.707 0l-4.096 4.096V11.5a.5.5 0 0 0-1 0v3.975a.5.5 0 0 0 .5.5H4.5a.5.5 0 0 0 0-1H1.732l4.096-4.096a.5.5 0 0 0 0-.707m4.344-4.344a.5.5 0 0 0 .707 0l4.096-4.096V4.5a.5.5 0 1 0 1 0V.525a.5.5 0 0 0-.5-.5H11.5a.5.5 0 0 0 0 1h2.768l-4.096 4.096a.5.5 0 0 0 0 .707"/></svg>
+                  <span>กดขยายภาพ</span>
+                </span>
+              </button>
+              <noscript><a class="img-zoom-fallback" href="assets/06-orca-decisions.jpg" target="_blank" rel="noopener">เปิดภาพเต็ม</a></noscript>
+            </div>
+
+            <div class="evidence-card">
+              <h3 class="evidence-title">ระบบ 4 บทบาท: ทีม Bot แยกบทบาทวางแผน ทำ และตรวจ <span class="nowrap">ใน Orca</span></h3>
+              <button type="button" class="img-zoom-card" data-lightbox-open="2" aria-label="ขยายภาพระบบ 4 บทบาท: ทีม Bot แยกบทบาทและ Workspace ใน Orca">
+                <img src="assets/07-orca-bot-team.jpg" alt="หลักฐานหน้าจอทีม Bot แยกบทบาทและ Workspace ใน Orca" />
+                <span class="img-zoom-badge img-zoom-badge--js">
+                  <svg class="bi bi-arrows-angle-expand" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.828 10.172a.5.5 0 0 0-.707 0l-4.096 4.096V11.5a.5.5 0 0 0-1 0v3.975a.5.5 0 0 0 .5.5H4.5a.5.5 0 0 0 0-1H1.732l4.096-4.096a.5.5 0 0 0 0-.707m4.344-4.344a.5.5 0 0 0 .707 0l4.096-4.096V4.5a.5.5 0 1 0 1 0V.525a.5.5 0 0 0-.5-.5H11.5a.5.5 0 0 0 0 1h2.768l-4.096 4.096a.5.5 0 0 0 0 .707"/></svg>
+                  <span>กดขยายภาพ</span>
+                </span>
+              </button>
+              <noscript><a class="img-zoom-fallback" href="assets/07-orca-bot-team.jpg" target="_blank" rel="noopener">เปิดภาพเต็ม</a></noscript>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Goals & Target Role (S09-S10, Editorial Thesis Split) -->
+    <section id="goals" class="section section--subtle" aria-labelledby="goals-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="goals-heading" class="section-title">เป้าหมายการทำงานและบทบาทที่ต้องการ</h2>
+        </div>
+
+        <div class="goals-stack">
+          <div class="goals-thesis reveal">
+            <div class="goals-thesis-main">
+              <span class="goals-thesis-eyebrow">บทบาทที่ต้องการ</span>
+              <p class="goals-thesis-quote">ผมอยากรับบทบาทที่ได้คิด AI Solution จากโจทย์ธุรกิจของลูกค้า และเข้าไปช่วยถึงหน้างานแบบ FDE เพื่อพัฒนาธุรกิจและตอบโจทย์ด้วย AI Transformation</p>
+            </div>
+            <div class="goals-thesis-context">
+              <h3 class="goals-thesis-context-title">ทิศทางที่สนใจ</h3>
+              <p class="goals-thesis-context-desc">เมื่อ AI เข้ามามีบทบาทในธุรกิจ ผมอยากได้ความท้าทายนี้เพื่อเปลี่ยนแปลงอนาคต และเป็นส่วนหนึ่งขององค์กรที่พัฒนาธุรกิจและตอบโจทย์ด้วย AI Transformation</p>
+            </div>
+          </div>
+
+          <div class="goals-pillars reveal" style="--stagger: 1">
+            <article class="goals-pillar">
+              <span class="goals-pillar-num">01</span>
+              <h3 class="goals-pillar-title">สิ่งที่มีแล้ว</h3>
+              <p class="goals-pillar-desc">ทีม AI ที่ผมใช้อยู่ตอนนี้คือจุดเริ่มต้น ผมอยากเอาวิธีนี้ไปช่วยทีมและลูกค้า</p>
+            </article>
+            <article class="goals-pillar">
+              <span class="goals-pillar-num">02</span>
+              <h3 class="goals-pillar-title">เป้าหมาย 2–3 ปี</h3>
+              <p class="goals-pillar-desc">อีก 2-3 ปี ผมอยากเป็น PM ที่ออกแบบ AI solution ให้ทั้งองค์กรใช้ได้จริง ไม่ใช่แค่เครื่องมือของคนไม่กี่คน และทำงานแบบ FDE คือลงไปนั่งกับลูกค้า ฟังว่างานติดตรงไหน แล้วพาทีมสร้างสิ่งที่แก้ตรงนั้น</p>
+            </article>
+            <article class="goals-pillar">
+              <span class="goals-pillar-num">03</span>
+              <h3 class="goals-pillar-title">วัดผลจากคนที่ใช้งาน</h3>
+              <p class="goals-pillar-desc">ผมวัดว่าสำเร็จจากคนที่ใช้งาน ว่าเขาทำงานได้ง่ายขึ้นและเร็วขึ้นไหม</p>
+            </article>
+          </div>
+
+          <div class="goals-visual-pair reveal" style="--stagger: 2">
+            <div class="story-visual-frame">
+              <img class="story-visual-img" src="assets/s08-fde-onsite-codex.png" alt="ภาพประกอบการทำงานร่วมกับลูกค้าหน้างานแบบ FDE" width="1448" height="1086" />
+            </div>
+            <div class="story-visual-frame">
+              <img class="story-visual-img" src="assets/s10-my-goals-codex.png" alt="ภาพประกอบเป้าหมาย 2-3 ปี การออกแบบ AI Solution ให้ทั้งองค์กรและวัดผลจากผู้ใช้งาน" width="1448" height="1086" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer / Contact Section (S11) -->
+  <footer id="contact" class="site-footer" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="footer-cta-card reveal">
+        <span class="badge badge--top">พร้อมเริ่มงานและพูดคุย</span>
+        <div class="footer-head">
+          <h2 id="contact-heading" class="footer-title">ขอบคุณครับ</h2>
+          <p class="footer-owner">ทยากร ศรีเสริม (ท็อป)</p>
+        </div>
+        <p class="footer-closing-note">งานที่ผมอยากทำคือทำให้ลูกค้าทำงานได้ง่ายขึ้นและเร็วขึ้นด้วย AI</p>
+
+        <div class="contact-row">
+          <span class="contact-item">
+            <svg class="bi bi-telephone" width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/></svg>
+            <a class="contact-link" href="tel:0653541939">065-354-1939</a>
+          </span>
+          <span class="contact-item">
+            <svg class="bi bi-envelope" width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg>
+            <a class="contact-link" href="mailto:tayakorn.srisurm@gmail.com">tayakorn.srisurm@gmail.com</a>
+          </span>
+          <span class="contact-item">
+            <svg class="bi bi-chat-dots" width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0m4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0m3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/><path d="m2.165 15.803.02-.004c1.83-.363 2.948-.842 3.468-1.105A9 9 0 0 0 8 15c4.418 0 8-3.134 8-7s-3.582-7-8-7-8 3.134-8 7c0 1.76.743 3.37 1.97 4.6a10.4 10.4 0 0 1-.524 2.318l-.003.011a11 11 0 0 1-.244.637c-.079.186.074.394.273.362a22 22 0 0 0 .693-.125m.8-3.108a1 1 0 0 0-.287-.801C1.618 10.83 1 9.468 1 8c0-3.192 3.004-6 7-6s7 2.808 7 6-3.004 6-7 6a8 8 0 0 1-2.088-.272 1 1 0 0 0-.711.074c-.387.196-1.24.57-2.634.893a11 11 0 0 0 .398-2"/></svg>
+            <span>LINE toploxman</span>
+          </span>
+        </div>
+
+        <div class="footer-actions">
+          <a class="btn-resume" href="assets/tayakorn-srisoem-pm-khaojai-it-resume.pdf" download="tayakorn-srisoem-pm-khaojai-it-resume.pdf">ดาวน์โหลด Resume (PDF)</a>
+          <a class="btn-secondary-dark" href="https://loxman.github.io/presentation-tayakorn-pm/">เปิด Presentation (11 หน้า)</a>
+        </div>
+      </div>
+
+      <div class="footer-bar">
+        <span>ทยากร ศรีเสริม (ท็อป) — เอกสารแนะนำตัวสำหรับตำแหน่ง Project Manager</span>
+        <a class="footer-back-top" href="#hero">กลับขึ้นด้านบน</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modals (Scroll-Preserving) -->
+  <div class="img-modal" data-modal="1" role="dialog" aria-modal="true" aria-label="ภาพขยายบทบาทคนตัดสินสุดท้าย: รายการตัดสินของท็อปใน Orca">
+    <div class="img-modal-box">
+      <div class="img-modal-head">
+        <span>บทบาทคนตัดสินสุดท้าย: ท็อปสั่งโจทย์และตัดสินขั้นสุดท้าย</span>
+        <button type="button" class="img-modal-close" data-lightbox-close>ปิด</button>
+      </div>
+      <div class="img-modal-body">
+        <img src="assets/06-orca-decisions.jpg" alt="ภาพขยายรายการตัดสินของท็อปใน Orca" />
+      </div>
+    </div>
+  </div>
+
+  <div class="img-modal" data-modal="2" role="dialog" aria-modal="true" aria-label="ภาพขยายระบบ 4 บทบาท: ทีม Bot แยกบทบาทและ Workspace ใน Orca">
+    <div class="img-modal-box">
+      <div class="img-modal-head">
+        <span>ระบบ 4 บทบาท: ทีม Bot แยกบทบาทวางแผน ทำ และตรวจ ใน Orca</span>
+        <button type="button" class="img-modal-close" data-lightbox-close>ปิด</button>
+      </div>
+      <div class="img-modal-body">
+        <img src="assets/07-orca-bot-team.jpg" alt="ภาพขยายทีม Bot แยกบทบาทและ Workspace ใน Orca" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var savedScrollY = 0;
+      var activeTrigger = null;
+      var activeModal = null;
+      var openBtns = document.querySelectorAll("[data-lightbox-open]");
+      var closeBtns = document.querySelectorAll("[data-lightbox-close]");
+      var modals = document.querySelectorAll(".img-modal");
+
+      function openLightbox(id, trigger) {
+        var modal = document.querySelector('.img-modal[data-modal="' + id + '"]');
+        if (!modal) return;
+        savedScrollY = window.scrollY;
+        activeTrigger = trigger;
+        activeModal = modal;
+        modal.classList.add("is-open");
+        document.body.style.overflow = "hidden";
+        var closeBtn = modal.querySelector("[data-lightbox-close]");
+        if (closeBtn) closeBtn.focus({ preventScroll: true });
+      }
+
+      function closeLightbox() {
+        if (!activeModal) return;
+        activeModal.classList.remove("is-open");
+        document.body.style.overflow = "";
+        var y = savedScrollY;
+        var trig = activeTrigger;
+        activeModal = null;
+        activeTrigger = null;
+        window.scrollTo({ top: y, left: 0, behavior: "instant" });
+        if (trig && typeof trig.focus === "function") {
+          trig.focus({ preventScroll: true });
+        }
+      }
+
+      for (var lbIdx = 0; lbIdx < openBtns.length; lbIdx++) {
+        openBtns[lbIdx].addEventListener("click", function () {
+          openLightbox(this.getAttribute("data-lightbox-open"), this);
+        });
+      }
+      for (var clIdx = 0; clIdx < closeBtns.length; clIdx++) {
+        closeBtns[clIdx].addEventListener("click", closeLightbox);
+      }
+      for (var mdIdx = 0; mdIdx < modals.length; mdIdx++) {
+        modals[mdIdx].addEventListener("click", function (e) {
+          if (e.target === this) closeLightbox();
+        });
+      }
+      document.addEventListener("keydown", function (e) {
+        if (!activeModal) return;
+        if (e.key === "Escape") {
+          closeLightbox();
+          return;
+        }
+        if (e.key === "Tab") {
+          var focusables = activeModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+          if (!focusables.length) return;
+          var first = focusables[0];
+          var last = focusables[focusables.length - 1];
+          if (e.shiftKey) {
+            if (document.activeElement === first || !activeModal.contains(document.activeElement)) {
+              e.preventDefault();
+              last.focus();
+            }
+          } else {
+            if (document.activeElement === last || !activeModal.contains(document.activeElement)) {
+              e.preventDefault();
+              first.focus();
+            }
+          }
+        }
+      });
+
+      var mobileMenu = document.getElementById("mobile-menu");
+      if (mobileMenu) {
+        var mobileLinks = mobileMenu.querySelectorAll("a");
+        for (var mlIdx = 0; mlIdx < mobileLinks.length; mlIdx++) {
+          mobileLinks[mlIdx].addEventListener("click", function () {
+            mobileMenu.open = false;
+          });
+        }
+      }
+
+      var orgLinks = document.querySelectorAll(".timeline-org-link");
+      for (var i = 0; i < orgLinks.length; i++) {
+        orgLinks[i].addEventListener("click", function (e) {
+          e.stopPropagation();
+        });
+      }
+
+      var timelineEl = document.getElementById("career-timeline");
+      if (timelineEl && "IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            for (var n = 0; n < entries.length; n++) {
+              if (entries[n].isIntersecting) {
+                timelineEl.classList.add("is-drawn");
+                observer.disconnect();
+                break;
+              }
+            }
+          },
+          { threshold: 0.15 }
+        );
+        observer.observe(timelineEl);
+      } else if (timelineEl) {
+        timelineEl.classList.add("is-drawn");
+      }
+
+      var storyViewport = document.getElementById("story-viewport");
+      var storyTrack = document.getElementById("story-track");
+      var storyPrev = document.getElementById("story-prev");
+      var storyNext = document.getElementById("story-next");
+      var storyCounter = document.getElementById("story-counter");
+      var storyDots = document.querySelectorAll("[data-story-dot]");
+      var storySlides = storyTrack ? storyTrack.querySelectorAll(".story-slide") : [];
+      var currentStory = 0;
+      var reduceMotionQuery = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+
+      function syncStoryViewportHeight(idx) {
+        if (!storyViewport || !storySlides.length) return;
+        var slide = storySlides[idx];
+        if (slide) {
+          storyViewport.style.height = Math.ceil(slide.getBoundingClientRect().height) + "px";
+        }
+      }
+
+      function updateStoryUi(idx) {
+        currentStory = Math.max(0, Math.min(idx, storySlides.length - 1));
+        if (storyCounter) {
+          storyCounter.textContent = "0" + (currentStory + 1) + " / 0" + storySlides.length;
+        }
+        if (storyPrev) storyPrev.disabled = currentStory === 0;
+        if (storyNext) storyNext.disabled = currentStory === storySlides.length - 1;
+        for (var d = 0; d < storyDots.length; d++) {
+          storyDots[d].setAttribute("aria-current", d === currentStory ? "true" : "false");
+        }
+        syncStoryViewportHeight(currentStory);
+      }
+
+      var isProgrammaticScroll = false;
+      var progScrollTimer = 0;
+
+      function goToStory(idx) {
+        if (!storyTrack || !storySlides.length) return;
+        var target = Math.max(0, Math.min(idx, storySlides.length - 1));
+        isProgrammaticScroll = true;
+        clearTimeout(progScrollTimer);
+        progScrollTimer = setTimeout(function () {
+          isProgrammaticScroll = false;
+        }, (reduceMotionQuery && reduceMotionQuery.matches) ? 50 : 600);
+        updateStoryUi(target);
+        var behavior = (reduceMotionQuery && reduceMotionQuery.matches) ? "auto" : "smooth";
+        storyTrack.scrollTo({ left: target * storyTrack.clientWidth, behavior: behavior });
+      }
+
+      if (storyTrack && storySlides.length) {
+        updateStoryUi(0);
+        window.addEventListener("load", function () {
+          syncStoryViewportHeight(currentStory);
+        });
+        window.addEventListener("resize", function () {
+          syncStoryViewportHeight(currentStory);
+        });
+        if (storyPrev) {
+          storyPrev.addEventListener("click", function () {
+            goToStory(currentStory - 1);
+          });
+        }
+        if (storyNext) {
+          storyNext.addEventListener("click", function () {
+            goToStory(currentStory + 1);
+          });
+        }
+        for (var dIdx = 0; dIdx < storyDots.length; dIdx++) {
+          storyDots[dIdx].addEventListener("click", function () {
+            goToStory(parseInt(this.getAttribute("data-story-dot"), 10));
+          });
+        }
+        var scrollRaf = 0;
+        storyTrack.addEventListener(
+          "scroll",
+          function () {
+            if (isProgrammaticScroll || scrollRaf) return;
+            scrollRaf = window.requestAnimationFrame(function () {
+              scrollRaf = 0;
+              if (!isProgrammaticScroll && storyTrack.clientWidth > 0) {
+                var idx = Math.round(storyTrack.scrollLeft / storyTrack.clientWidth);
+                if (idx !== currentStory) updateStoryUi(idx);
+              }
+            });
+          },
+          { passive: true }
+        );
+      }
+
+      var revealEls = document.querySelectorAll(".reveal");
+      function showAllReveals() {
+        for (var r = 0; r < revealEls.length; r++) {
+          revealEls[r].classList.add("is-visible");
+        }
+      }
+      function revealVisibleNow() {
+        var vh = window.innerHeight || document.documentElement.clientHeight;
+        for (var r = 0; r < revealEls.length; r++) {
+          if (!revealEls[r].classList.contains("is-visible")) {
+            var rect = revealEls[r].getBoundingClientRect();
+            if (rect.top <= vh * 0.95 && rect.bottom >= 0) {
+              revealEls[r].classList.add("is-visible");
+            }
+          }
+        }
+      }
+      if (reduceMotionQuery && reduceMotionQuery.matches) {
+        showAllReveals();
+      } else if (revealEls.length && "IntersectionObserver" in window) {
+        var revealObserver = new IntersectionObserver(
+          function (entries) {
+            for (var p = 0; p < entries.length; p++) {
+              if (entries[p].isIntersecting) {
+                entries[p].target.classList.add("is-visible");
+                revealObserver.unobserve(entries[p].target);
+              }
+            }
+          },
+          { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+        );
+        for (var q = 0; q < revealEls.length; q++) {
+          revealObserver.observe(revealEls[q]);
+        }
+        window.addEventListener("scroll", revealVisibleNow, { passive: true });
+        window.addEventListener("hashchange", revealVisibleNow);
+      } else {
+        showAllReveals();
+      }
+      if (reduceMotionQuery && typeof reduceMotionQuery.addEventListener === "function") {
+        reduceMotionQuery.addEventListener("change", function (e) {
+          if (e.matches) showAllReveals();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
