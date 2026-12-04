@@ -2250,6 +2250,67 @@
       .goals-pillar-desc { font-size: 16px; }
     }
 
+    /* Typography aligned to the approved reading and heading scale. */
+    @media (min-width: 1024px) {
+      #timeline .timeline-stage { min-height: 650px; }
+    }
+    #hero .hero-subtitle { font-size: 18px; line-height: 1.45; }
+    #hero .stat-label { font-size: 15px; }
+    #hero .stat-value { font-size: 48px; white-space: nowrap; }
+    #snapshot .box-heading,
+    #timeline .timeline-panel-title { font-size: 24px; font-weight: 600; line-height: 1.3; }
+    #snapshot .box-list li,
+    #stories .box-list li,
+    #snapshot .kv-list li,
+    #snapshot .snapshot-frame,
+    #snapshot .snapshot-role-desc,
+    #timeline .timeline-list li,
+    #stories .box-text,
+    #ai-team .box-text { font-size: 17px; line-height: 1.6; }
+    #ai-team .img-zoom-badge span,
+    #ai-team .img-zoom-fallback { font-weight: 500; }
+    #contact .contact-item span,
+    #contact .contact-link { font-size: 15px; }
+    #contact .footer-closing-note { line-height: 1.45; }
+    #contact .footer-title { font-weight: 600; }
+    .img-modal-close { font-family: var(--font-body); font-weight: 500; }
+    .img-modal-head span { font-size: 15px; font-weight: 500; }
+
+    @media (max-width: 1023px) {
+      .mobile-menu-btn { font-size: 14px; font-weight: 500; }
+      .mobile-menu-list li a { font-size: 14px; }
+      #hero .stat-label { font-size: 13px; }
+      #hero .stat-value { font-size: 30px; }
+      #timeline .timeline-hint span,
+      #timeline .timeline-panel-role { font-size: 14px; }
+    }
+
+    @media (max-width: 767px) {
+      #hero .hero-subtitle { font-size: 14px; }
+      #hero .stat-value { font-size: 34px; }
+      #snapshot .badge,
+      #stories .badge,
+      #ai-team .badge,
+      #contact .badge--top { font-size: 13px; }
+      #snapshot .box-heading,
+      #timeline .timeline-panel-title,
+      #stories .story-title { font-size: 20px; }
+      #snapshot .box-list li,
+      #stories .box-list li,
+      #snapshot .kv-list li,
+      #snapshot .snapshot-frame,
+      #snapshot .snapshot-role-desc,
+      #timeline .timeline-list li,
+      #stories .box-text,
+      #ai-team .box-text { font-size: 16px; }
+      #contact .contact-item span,
+      #contact .contact-link { font-size: 14px; }
+      #contact .footer-closing-note { font-size: 14px; }
+      #contact .footer-title { font-size: 26px; }
+      .img-modal-close,
+      .img-modal-head span { font-size: 14px; }
+    }
+
     /* Reduced Motion: Disable all animations & transitions cleanly */
     @media (prefers-reduced-motion: reduce) {
       html,
@@ -2393,7 +2454,7 @@
               <li>ระบบ WMS ให้รัฐวิสาหกิจทั่วประเทศ</li>
               <li>Logistics Platform ให้โรงงานอุตสาหกรรม</li>
               <li>ระบบสื่อสารให้ธนาคารในไทย</li>
-              <li>Seller Portal และระบบจัดการคำสั่งซื้อให้สตาร์ตอัป</li>
+              <li>Seller Portal และระบบจัดการ<span class="nowrap">คำสั่งซื้อให้สตาร์ตอัป</span></li>
             </ul>
           </article>
 
@@ -2419,7 +2480,7 @@
             <h3 class="box-heading">วุฒิการศึกษาและการสื่อสาร</h3>
             <ul class="kv-list">
               <li><span class="kv-label">การศึกษา:</span> วท.บ. วิศวกรรมซอฟต์แวร์ คณะวิทยาการสารสนเทศ มหาวิทยาลัยบูรพา</li>
-              <li><span class="kv-label">ภาษา:</span> ไทย (ภาษาแม่) และอังกฤษ (สื่อสารกับผู้บริหารได้)</li>
+              <li><span class="kv-label">ภาษา:</span> ไทย (ภาษาแม่) และอังกฤษ <span class="nowrap">(สื่อสารกับผู้บริหารได้)</span></li>
             </ul>
           </article>
         </div>
@@ -2468,7 +2529,7 @@
                     <div class="timeline-panel-section">
                       <h4 class="timeline-panel-heading">Job Responsibility</h4>
                       <ul class="timeline-list">
-                        <li>เก็บความต้องการจากผู้เกี่ยวข้องเพื่อกำหนดขอบเขต งานส่งมอบ การจัดสรรทรัพยากร แผนงานหลัก และงบประมาณ</li>
+                        <li>เก็บความต้องการจากผู้เกี่ยวข้องเพื่อกำหนดขอบเขต งานส่งมอบ การจัดสรรทรัพยากร <span class="nowrap">แผนงานหลัก และงบประมาณ</span></li>
                         <li>นำทีมวิศวกรรมและทีมส่งมอบข้ามสายงาน สนับสนุนทั้งทีมเทคนิคและทีมธุรกิจในงานหลักและงานเร่งด่วนเชิงกลยุทธ์</li>
                         <li>จัดทำรายงานความคืบหน้า, status dashboard, สรุปงบ, risk/issue log, SRS/FSD, architecture diagram, เอกสารเทคนิค และ MOM ด้วย multi-agent workflows และ AI</li>
                         <li>ประเมินความเสี่ยง ปัญหา และความคลาดเคลื่อนของขอบเขตงาน รับฟัง feedback ผู้ใช้ และรักษาคุณภาพซอฟต์แวร์ตลอดรอบการ<span class="nowrap">ทดสอบและส่งมอบ</span></li>
@@ -2516,7 +2577,7 @@
                         <li>จัดทำแผนหลักและ Work Breakdown Structure (WBS) ติดตาม milestone, dependency และ <span class="nowrap">critical path</span></li>
                         <li>ทำรายงานสถานะผู้บริหาร สรุปงบ/กำหนดการ และ milestone dashboard พร้อมยกระดับความเสี่ยง<span class="nowrap">และแผนรับมือ</span></li>
                         <li>วางมาตรฐานเอกสารโครงการครบวงจร ตั้งแต่ sign-off ความต้องการจนถึง UAT และ<span class="nowrap">ส่งมอบใช้งานจริง</span></li>
-                        <li>แนะนำทีมปรับปรุงกระบวนการและ Agile โดยใช้ feedback ผู้ใช้จริงพัฒนาหลังขึ้นระบบและยกระดับคุณภาพส่งมอบ</li>
+                        <li>แนะนำทีมปรับปรุงกระบวนการและ Agile โดยใช้ feedback ผู้ใช้จริงพัฒนาหลังขึ้นระบบ<span class="nowrap">และยกระดับคุณภาพส่งมอบ</span></li>
                       </ul>
                     </div>
                     <div class="timeline-panel-section">
@@ -2567,7 +2628,7 @@
                     <div class="timeline-panel-section">
                       <h4 class="timeline-panel-heading">Achievement</h4>
                       <ul class="timeline-list">
-                        <li>ส่งมอบแพลตฟอร์มโลจิสติกส์ครบวงจร (End-to-End Logistics Platform) ให้โรงงานอุตสาหกรรมการผลิต</li>
+                        <li>ส่งมอบแพลตฟอร์มโลจิสติกส์ครบวงจร (End-to-End Logistics Platform) ให้<span class="nowrap">โรงงานอุตสาหกรรมการผลิต</span></li>
                         <li>สร้างและโค้ชทีม cross-function ให้ทำงานบนกรอบ <span class="nowrap">Agile with Scrum</span></li>
                       </ul>
                     </div>
@@ -2657,7 +2718,7 @@
                       <h4 class="timeline-panel-heading">Achievement</h4>
                       <ul class="timeline-list">
                         <li>ส่งมอบแพลตฟอร์ม Seller Portal และ Order Management ที่รองรับการขยายตัวให้บริษัท<span class="nowrap">สตาร์ทอัพไทย</span></li>
-                        <li>สอนงานและถ่ายทอดความรู้ทางเทคนิคให้ Junior Developers ภายในทีม</li>
+                        <li>สอนงานและถ่ายทอดความรู้ทางเทคนิคให้ <span class="nowrap">Junior Developers ภายในทีม</span></li>
                       </ul>
                     </div>
                   </div>
@@ -2702,7 +2763,7 @@
                   </div>
                   <div class="box">
                     <span class="badge">มุมมองจากทีม</span>
-                    <p class="box-text">เพื่อนร่วมงานมักบอกว่าผมจริงจัง ละเอียด ไม่ปล่อยอะไรง่ายๆ ตั้งใจให้งานออกมาดีทุกทาง เล่นเป็นเล่น จริงจังเป็นจริงจัง และหาทางให้ทีมทำงานง่ายขึ้นและเร็วขึ้น</p>
+                    <p class="box-text">เพื่อนร่วมงานมักบอกว่าผมจริงจัง ละเอียด ไม่ปล่อยอะไรง่ายๆ ตั้งใจให้งานออกมาดีทุกทาง เล่นเป็นเล่น จริงจังเป็นจริงจัง และหาทางให้ทีม<span class="nowrap">ทำงานง่ายขึ้นและเร็วขึ้น</span></p>
                   </div>
                 </div>
                 <div class="story-visual-frame">
@@ -2729,7 +2790,7 @@
                   </div>
                   <div class="box box--top">
                     <span class="badge badge--top">บทเรียนสำคัญ</span>
-                    <p class="box-text">ถ้าย้อนกลับไปได้ ผมจะผูกความต้องการทุกข้อกับขอบเขต TOR ตั้งแต่ต้น เพราะตอนตรวจรับ ลูกค้าตรวจตาม TOR</p>
+                    <p class="box-text">ถ้าย้อนกลับไปได้ ผมจะผูกความต้องการทุกข้อกับขอบเขต TOR ตั้งแต่ต้น เพราะตอนตรวจรับ ลูกค้า<span class="nowrap">ตรวจตาม TOR</span></p>
                   </div>
                 </div>
                 <div class="story-visual-frame">
@@ -2757,7 +2818,7 @@
               </div>
               <div class="box box--top">
                 <span class="badge badge--top">จุดเปลี่ยนของเหตุการณ์</span>
-                <p class="box-text">การพาทีมพัฒนาเข้าไปฟังลูกค้าด้วยกัน ทำให้ทีมเข้าใจสถานการณ์และพร้อมช่วยกันจัดลำดับงานใหม่จนส่งมอบได้ตามที่รับปาก</p>
+                <p class="box-text">การพาทีมพัฒนาเข้าไปฟังลูกค้าด้วยกัน ทำให้ทีมเข้าใจสถานการณ์และพร้อมช่วยกันจัดลำดับงานใหม่<span class="nowrap">จนส่งมอบได้ตามที่รับปาก</span></p>
               </div>
             </article>
 
@@ -2768,7 +2829,7 @@
                 <div class="story-col">
                   <div class="box">
                     <span class="badge">ก่อน</span>
-                    <p class="box-text">ผมเชื่อรายงานโดยไม่ตรวจและไว้ใจทีมเพราะเคยเห็นฝีมือกันมาก่อน แต่คนเราเปลี่ยนแปลงได้ ปัญหาจึงมาเกิดวันรวมเล่มจากหลายทีม ทั้งเอกสารของแต่ละระบบที่ไม่สอดคล้องกัน การออกแบบที่ไม่จบกระบวนการ และความเข้าใจผิด ตอนนั้นแก้ไม่ทันแล้ว จึงส่งไปก่อนและยอมรับกับลูกค้า</p>
+                    <p class="box-text">ผมเชื่อรายงานโดยไม่ตรวจและไว้ใจทีมเพราะเคยเห็นฝีมือกันมาก่อน แต่คนเราเปลี่ยนแปลงได้ ปัญหาจึงมาเกิดวันรวมเล่มจากหลายทีม ทั้งเอกสารของแต่ละระบบที่ไม่สอดคล้องกัน การออกแบบที่ไม่จบกระบวนการ และความเข้าใจผิด ตอนนั้นแก้ไม่ทันแล้ว จึงส่งไปก่อนและ<span class="nowrap">ยอมรับกับลูกค้า</span></p>
                   </div>
                   <div class="box box--top">
                     <span class="badge badge--top">หลัง</span>
@@ -2810,7 +2871,7 @@
 
             <div class="box box--subtle">
               <span class="badge">แนวคิดการใช้งาน AI</span>
-              <p class="box-text">ก่อนมีทีม AI ผมต้องเตรียมเอกสารอย่างน้อย 1 เดือนล่วงหน้า ช่วงแรก AI ก็ใช้เวลานานกว่าจะปรับให้คุ้นมือและทำเอกสารให้อ่านแล้วไม่เหมือน AI ทำ ผมมอง AI เหมือนเด็กใหม่ที่เก่งแต่ไม่รู้บริบทงาน จึงทำให้ดูก่อน เอาตัวอย่างจริงให้วิเคราะห์ ให้ทำงานและเริ่มตรวจทีละจุด รวมถึงให้ AI วางแผนตรวจงานของตัวเองก่อนส่งมาให้ตรวจ และทำให้คนที่ยังไม่เชื่อในทีมเห็นว่ามันช่วยงานได้จริง</p>
+              <p class="box-text">ก่อนมีทีม AI ผมต้องเตรียมเอกสารอย่างน้อย 1 เดือนล่วงหน้า ช่วงแรก AI ก็ใช้เวลานานกว่าจะปรับให้คุ้นมือและทำเอกสารให้อ่านแล้วไม่เหมือน AI ทำ ผมมอง AI เหมือนเด็กใหม่ที่เก่งแต่ไม่รู้บริบทงาน จึงทำให้ดูก่อน เอาตัวอย่างจริงให้วิเคราะห์ ให้ทำงานและเริ่มตรวจทีละจุด รวมถึงให้ AI วางแผนตรวจงานของตัวเองก่อนส่งมาให้ตรวจ และทำให้คนที่ยังไม่เชื่อในทีมเห็นว่า<span class="nowrap">มันช่วยงานได้จริง</span></p>
             </div>
           </div>
 
@@ -2919,7 +2980,7 @@
           <h2 id="contact-heading" class="footer-title">ขอบคุณครับ</h2>
           <p class="footer-owner">ทยากร ศรีเสริม (ท็อป)</p>
         </div>
-        <p class="footer-closing-note">งานที่ผมอยากทำคือทำให้ลูกค้าทำงานได้ง่ายขึ้นและเร็วขึ้นด้วย AI</p>
+        <p class="footer-closing-note">งานที่ผมอยากทำคือทำให้ลูกค้าทำงานได้ง่ายขึ้นและ<span class="nowrap">เร็วขึ้นด้วย AI</span></p>
 
         <div class="contact-row">
           <span class="contact-item">
