@@ -1369,6 +1369,7 @@
 
     .ai-team-subcards {
       margin-top: 20px;
+      grid-template-columns: 1fr;
     }
 
     html:not(.js) .img-zoom-card {
@@ -2468,7 +2469,7 @@
             <span class="badge badge--top">สไตล์การ<span class="nowrap">ทำงาน</span>ของผม</span>
             <h3 class="box-heading">แนวทางการ<span class="nowrap">ทำงาน</span>ร่วมกับทีม</h3>
             <p class="snapshot-quote">เล่นเป็นเล่น จริงจังเป็นจริงจัง <span class="nowrap">ไม่ปล่อยอะไรง่ายๆ</span> วางแนวทาง<span class="nowrap">แก้ปัญหา</span>ให้ทีม<span class="nowrap">ทำงาน</span><span class="nowrap">ง่ายขึ้น</span> <span class="nowrap">เร็วขึ้น</span> และ<span class="nowrap">ส่งมอบตามแผน</span></p>
-            <p class="snapshot-frame"><strong>กรอบงาน:</strong> Agile (Scrum), Waterfall และแบบผสม พร้อม<span class="nowrap">จัดทำ</span> WBS ประเมิน<span class="nowrap">ความเสี่ยง</span> <span class="nowrap">และคุม UAT</span></p>
+            <p class="snapshot-frame"><strong>กรอบงาน:</strong> Agile (Scrum), Waterfall และ<span class="nowrap">แบบผสม</span> พร้อม<span class="nowrap">จัดทำ</span> WBS <span class="nowrap">จัดลำดับ backlog</span> และ roadmap ประเมิน<span class="nowrap">ความเสี่ยง</span> <span class="nowrap">และคุม UAT</span> <span class="nowrap">จนพร้อมเปิดใช้</span></p>
           </article>
 
           <article class="box">
@@ -2536,9 +2537,9 @@
                       <h4 class="timeline-panel-heading">Job Responsibility</h4>
                       <ul class="timeline-list">
                         <li>เก็บ<span class="nowrap">ความต้องการ</span>จากผู้เกี่ยวข้องเพื่อกำหนดขอบเขต งาน<span class="nowrap">ส่งมอบ</span> การ<span class="nowrap">จัดสรรทรัพยากร</span> <span class="nowrap">แผนงานหลัก</span> และ<span class="nowrap">งบประมาณ</span></li>
-                        <li>นำทีมวิศวกรรมและทีม<span class="nowrap">ส่งมอบ</span><span class="nowrap">ข้ามสายงาน</span> สนับสนุนทั้งทีมเทคนิคและทีมธุรกิจในงานหลักและงาน<span class="nowrap">เร่งด่วน</span>เชิงกลยุทธ์</li>
-                        <li><span class="nowrap">จัดทำ</span>รายงาน<span class="nowrap">ความคืบหน้า</span>, status dashboard, สรุปงบ, risk/issue log, SRS/FSD, architecture diagram, เอกสารเทคนิค และ MOM ด้วย <span class="nowrap">multi-agent</span> workflows และ AI</li>
-                        <li>ประเมิน<span class="nowrap">ความเสี่ยง</span> ปัญหา และความคลาดเคลื่อนของ<span class="nowrap">ขอบเขตงาน</span> <span class="nowrap">รับฟัง</span> feedback ผู้ใช้ และรักษาคุณภาพซอฟต์แวร์ตลอดรอบการ<span class="nowrap">ทดสอบและส่งมอบ</span></li>
+                        <li>นำทีมวิศวกรรม UX/UI, QA และทีม<span class="nowrap">ส่งมอบ</span><span class="nowrap">ข้ามสายงาน</span> สนับสนุนทั้ง<span class="nowrap">ทีมเทคนิค</span>และ<span class="nowrap">ทีมธุรกิจ</span>ใน<span class="nowrap">งานหลัก</span>และ<span class="nowrap">โครงการ</span><span class="nowrap">เชิงกลยุทธ์</span></li>
+                        <li><span class="nowrap">จัดทำ</span>รายงาน<span class="nowrap">ความคืบหน้า</span>, status dashboard, สรุปงบ, risk/issue log, SRS/FSD, architecture diagram, เอกสารเทคนิค และ MOM ด้วย <span class="nowrap">multi-agent</span> workflows และ AI โดยมี<span class="nowrap">คนตรวจทาน</span></li>
+                        <li>ประเมิน<span class="nowrap">ความเสี่ยง</span> ปัญหา และ<span class="nowrap">ความคลาดเคลื่อน</span>ของ<span class="nowrap">ขอบเขตงาน</span> นำ feedback ผู้ใช้มา<span class="nowrap">ปรับปรุง</span><span class="nowrap">ผลิตภัณฑ์ดิจิทัล</span><span class="nowrap">ต่อเนื่อง</span> และรักษาคุณภาพซอฟต์แวร์ตั้งแต่ทดสอบ<span class="nowrap">จนพร้อมเปิดใช้</span></li>
                       </ul>
                     </div>
                     <div class="timeline-panel-section">
@@ -2582,7 +2583,7 @@
                         <li>ประสานทีมพัฒนา<span class="nowrap">ข้ามสายงาน</span>และ<span class="nowrap">พาร์ทเนอร์</span>ภายนอก <span class="nowrap">ส่งมอบ</span>ระบบองค์กรตรงเวลา อยู่ในงบ และตรง<span class="nowrap">ความต้องการหลัก</span></li>
                         <li><span class="nowrap">จัดทำ</span>แผนหลักและ <span class="nowrap">Work Breakdown Structure</span> (WBS) ติดตาม milestone, dependency และ <span class="nowrap">critical path</span></li>
                         <li>ทำรายงานสถานะผู้บริหาร สรุปงบ/กำหนดการ และ milestone dashboard พร้อม<span class="nowrap">ยกระดับ</span><span class="nowrap">ความเสี่ยง</span><span class="nowrap">และแผนรับมือ</span></li>
-                        <li>วางมาตรฐานเอกสารโครงการ<span class="nowrap">ครบวงจร</span> ตั้งแต่ <span class="nowrap">sign-off</span> <span class="nowrap">ความต้องการ</span>จนถึง UAT และ<span class="nowrap">ส่งมอบใช้งานจริง</span></li>
+                        <li>วางมาตรฐานเอกสารโครงการ<span class="nowrap">ครบวงจร</span> ตั้งแต่ <span class="nowrap">sign-off</span> <span class="nowrap">ความต้องการ</span> ผ่าน UAT และการ<span class="nowrap">เตรียมพร้อมเปิดใช้</span> จนถึง<span class="nowrap">ส่งมอบ</span>ให้<span class="nowrap">ทีมปฏิบัติการ</span></li>
                         <li>แนะนำทีมปรับปรุงกระบวนการและ Agile โดยใช้ feedback <span class="nowrap">ผู้ใช้จริง</span>พัฒนาหลัง<span class="nowrap">ขึ้นระบบ</span><span class="nowrap">และยกระดับคุณภาพส่งมอบ</span></li>
                       </ul>
                     </div>
@@ -2624,7 +2625,7 @@
                     <div class="timeline-panel-section">
                       <h4 class="timeline-panel-heading">Job Responsibility</h4>
                       <ul class="timeline-list">
-                        <li>บริหารทีมวิศวกรรม<span class="nowrap">ข้ามสายงาน</span> ได้แก่ Software Engineers, <span class="nowrap">Business Analysts</span>, <span class="nowrap">Architecture Designers</span>, QA <span class="nowrap">และ UX/UI</span></li>
+                        <li>บริหารทีม<span class="nowrap">ข้ามสายงาน</span> ได้แก่ Software Engineers, <span class="nowrap">Business Analysts</span>, <span class="nowrap">Architecture Designers</span>, QA <span class="nowrap">และ UX/UI</span></li>
                         <li>สนับสนุนทีมวิศวกรรมดำเนินงานตามแผน<span class="nowrap">ส่งมอบ</span> แก้ไขคอขวดทางเทคนิค และ<span class="nowrap">ส่งมอบ</span>งาน<span class="nowrap">ตามข้อตกลง</span></li>
                         <li>ร่วมกับ PM และที่ปรึกษาธุรกิจแปลง workflow <span class="nowrap">โลจิสติกส์</span>โรงงานอุตสาหกรรมที่<span class="nowrap">ซับซ้อน</span>เป็นซอฟต์แวร์หลัก</li>
                         <li>ประเมินผลงานทีม ทำ technical review และกำหนดมาตรฐานโค้ดกับ<span class="nowrap">สถาปัตยกรรมระบบ</span></li>
@@ -2890,10 +2891,6 @@
           <div class="box box--subtle">
             <span class="badge">ระบบ <span class="nowrap">4 บทบาท</span></span>
             <p class="box-text">งานแบ่ง <span class="nowrap">4 บทบาท</span>: วางแผน ทำ ตรวจ <span class="nowrap">และคนตัดสินสุดท้าย</span></p>
-          </div>
-          <div class="box box--subtle">
-            <span class="badge">ความปลอดภัยข้อมูล</span>
-            <p class="box-text">ข้อมูลลูกค้าไม่ถูกส่งเข้า AI สาธารณะ</p>
           </div>
         </div>
 
